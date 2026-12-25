@@ -1,0 +1,27 @@
+{
+  "author": "VantoPlus",
+  "language": "en",
+  "telegram": {
+    "token": "",
+    "chat_id": ""
+  },
+  "pages": [
+    {
+      "id": "demo",
+      "label": "Sample plans",
+      "url": "https://catalog.example.org/plans",
+      "minutes": 10,
+      "items": [
+        "Starter Duo Music Plan",
+        "Premium Music Plan"
+      ],
+      "currency": "USD",
+      "mode": "css",
+      "cycle": "Monthly",
+      "header": "Price/mo",
+      "row": "tr",
+      "name": "td:first-child",
+      "price": "td:nth-child(9)"
+    }
+  ]
+}

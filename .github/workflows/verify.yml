@@ -1,0 +1,33 @@
+name: Check sources and assemble Windows kit
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --prefix src --ignore-scripts
+      - run: node src/node_modules/playwright-core/cli.js install --with-deps chromium
+      - run: |
+          export PRICE_TEST_CHROMIUM="$(node -p "require('./src/node_modules/playwright-core').chromium.executablePath()")"
+          npm --prefix src test
+      - run: python3 src/package_windows.py
+  privacy:
+    runs-on: windows-2022
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --prefix src --ignore-scripts
+      - run: node --test --test-name-pattern="Windows DPAPI" tests/pages.test.js

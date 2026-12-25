@@ -1,0 +1,15 @@
+node_modules/
+data/
+backup-*/
+stage-*/
+base.json
+config.json
+.env*
+*.log
+*.tmp
+*.key
+*.pfx
+*.zip
+*.exe
+*.bundle
+source-profiles.json

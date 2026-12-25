@@ -1,0 +1,17 @@
+{
+  "name": "pricepuffin",
+  "version": "0.9.1",
+  "private": true,
+  "author": "VantoPlus",
+  "license": "MIT",
+  "description": "Telegram alerts and per-item price history for public product pages.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test ../tests/pages.test.js ../tests/scanner.test.js ../tests/tables.test.js ../tests/test.js ../tests/timezone.test.js ../tests/traffic.test.js"
+  },
+  "dependencies": {
+    "playwright-core": "1.62.1"
+  }
+}
