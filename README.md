@@ -1,13 +1,18 @@
 ![PricePuffin — Price alerts in Telegram by VantoPlus](docs/images/PricePuffin-cover.png)
 
 <p align="center">
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><img src="https://img.shields.io/badge/Download%20PricePuffin%200.9.1-00796B?style=for-the-badge" alt="Download PricePuffin 0.9.1"></a><br>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><strong>Windows x64 · ZIP · 51.3 MiB</strong></a>
+</p>
+
+<p align="center">
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-102041">
   <img alt="Node.js included" src="https://img.shields.io/badge/Node.js-included-07796c">
   <img alt="9 languages" src="https://img.shields.io/badge/Languages-9-102041">
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-07796c"></a>
 </p>
 
-🌐 **English** · [Deutsch](docs/languages/README.de.md) · [Français](docs/languages/README.fr.md) · [Español](docs/languages/README.es.md) · [Português](docs/languages/README.pt.md) · [Russian](docs/languages/README.ru.md) · [简体中文](docs/languages/README.zh.md) · [한국어](docs/languages/README.ko.md) · [日本語](docs/languages/README.ja.md)
+🌐 **English** · [Deutsch](docs/languages/README.de.md) · [Français](docs/languages/README.fr.md) · [Español](docs/languages/README.es.md) · [Português](docs/languages/README.pt.md) · [Русский](docs/languages/README.ru.md) · [简体中文](docs/languages/README.zh.md) · [한국어](docs/languages/README.ko.md) · [日&#8288;本&#8288;語](docs/languages/README.ja.md)
 
 # PricePuffin · Get price changes in Telegram
 
@@ -86,4 +91,4 @@ Keep your computer online and awake. Settings and history stay on it. Commands a
 
 ---
 
-**English** · [Deutsch](docs/languages/README.de.md) · [Français](docs/languages/README.fr.md) · [Español](docs/languages/README.es.md) · [Português](docs/languages/README.pt.md) · [Russian](docs/languages/README.ru.md) · [简体中文](docs/languages/README.zh.md) · [한국어](docs/languages/README.ko.md) · [日本語](docs/languages/README.ja.md)
+**English** · [Deutsch](docs/languages/README.de.md) · [Français](docs/languages/README.fr.md) · [Español](docs/languages/README.es.md) · [Português](docs/languages/README.pt.md) · [Русский](docs/languages/README.ru.md) · [简体中文](docs/languages/README.zh.md) · [한국어](docs/languages/README.ko.md) · [日&#8288;本&#8288;語](docs/languages/README.ja.md)

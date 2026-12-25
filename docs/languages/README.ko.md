@@ -1,13 +1,18 @@
 ![PricePuffin — Price alerts in Telegram by VantoPlus](../images/PricePuffin-cover.png)
 
 <p align="center">
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><img src="https://img.shields.io/badge/PricePuffin%200.9.1%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-00796B?style=for-the-badge" alt="PricePuffin 0.9.1 다운로드"></a><br>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><strong>Windows x64 · ZIP · 51.3 MiB</strong></a>
+</p>
+
+<p align="center">
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-102041">
   <img alt="Node.js included" src="https://img.shields.io/badge/Node.js-included-07796c">
   <img alt="9 languages" src="https://img.shields.io/badge/Languages-9-102041">
   <a href="../../LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-07796c"></a>
 </p>
 
-🌐 [English](../../README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md) · [Russian](README.ru.md) · [简体中文](README.zh.md) · **한국어** · [日本語](README.ja.md)
+🌐 [English](../../README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · **한국어** · [日&#8288;本&#8288;語](README.ja.md)
 
 # PricePuffin · 가격 변동을 텔레그램으로 받아보세요
 
@@ -86,4 +91,4 @@
 
 ---
 
-[English](../../README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md) · [Russian](README.ru.md) · [简体中文](README.zh.md) · **한국어** · [日本語](README.ja.md)
+[English](../../README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [简体中文](README.zh.md) · **한국어** · [日&#8288;本&#8288;語](README.ja.md)
