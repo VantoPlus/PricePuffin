@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1084" viewBox="0 0 1000 1084" lang="ja" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK JP, sans-serif">
+<title id="title">PC または VPS  /  Telegram</title><desc id="desc">PC または VPS · 価格の確認と履歴の保存 · 外出先からスマホで操作 · コマンド · 通知 · Windows の準備 · すべてのユーザー向けに Chrome または Edge をインストールし、ZIP を展開します。 · ボットを作成 · @BotFather に /newbot を送り、トークンをコピーします。 · Install.cmd を起動 · 管理者として実行し、タイムゾーンを選んでトークンを貼り付けます。 · チャットを連携 · 3 分以内にインストーラーのリンクを開き「開始」をタップします。 · PASS を確認 · PC の電源とネット接続を維持し、スリープを無効にします。 · 商品を追加 · 歓迎メッセージが届いたら /newpage を送り、リンクを入力して商品を選び、保存します。</desc>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop offset="0.000" stop-color="#0c2043" stop-opacity="1"/><stop offset="0.500" stop-color="#091831" stop-opacity="1"/><stop offset="1.000" stop-color="#061329" stop-opacity="1"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop offset="0.000" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.333" stop-color="#7a99b9" stop-opacity="1"/><stop offset="0.667" stop-color="#355473" stop-opacity="1"/><stop offset="1.000" stop-color="#d9f8ff" stop-opacity="1"/></linearGradient>
+<linearGradient id="display" x2="0" y2="1"><stop offset="0.000" stop-color="#133861" stop-opacity="1"/><stop offset="1.000" stop-color="#091b39" stop-opacity="1"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop offset="0.000" stop-color="#3778cf" stop-opacity="1"/><stop offset="0.500" stop-color="#1550b8" stop-opacity="1"/><stop offset="1.000" stop-color="#0b2561" stop-opacity="1"/></linearGradient>
+<linearGradient id="aqua" x2="0" y2="1"><stop offset="0.000" stop-color="#85ffec" stop-opacity="1"/><stop offset="0.500" stop-color="#1fe8b3" stop-opacity="1"/><stop offset="1.000" stop-color="#04827e" stop-opacity="1"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0.000" stop-color="#73ddff" stop-opacity="1"/><stop offset="0.500" stop-color="#339beb" stop-opacity="1"/><stop offset="1.000" stop-color="#115acc" stop-opacity="1"/></linearGradient>
+<linearGradient id="gold" x2="0" y2="1"><stop offset="0.000" stop-color="#fff6a1" stop-opacity="1"/><stop offset="0.500" stop-color="#ffb032" stop-opacity="1"/><stop offset="1.000" stop-color="#ff692b" stop-opacity="1"/></linearGradient>
+<linearGradient id="polar" x2="1" y2="0"><stop offset="0.000" stop-color="#0e3442" stop-opacity="1"/><stop offset="0.500" stop-color="#0e243f" stop-opacity="1"/><stop offset="1.000" stop-color="#102b57" stop-opacity="1"/></linearGradient>
+<linearGradient id="chart" x2="0" y2="1"><stop offset="0.000" stop-color="#1ae7be" stop-opacity="0.6"/><stop offset="1.000" stop-color="#1ae7be" stop-opacity="0"/></linearGradient>
+<radialGradient id="teal"><stop stop-color="#10f4ca" stop-opacity=".31"/><stop offset="1" stop-color="#10f4ca" stop-opacity="0"/></radialGradient>
+<radialGradient id="ice"><stop stop-color="#3094ff" stop-opacity=".31"/><stop offset="1" stop-color="#3094ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun"><stop stop-color="#ff9b38" stop-opacity=".31"/><stop offset="1" stop-color="#ff9b38" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#a2d6ff" fill-opacity=".14"/></pattern><clipPath id="frame"><rect width="1000" height="1084" rx="32"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="1000" height="1084" rx="0" fill="url(#bg)" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1000" height="1084" rx="0" fill="url(#polar)" stroke="none" stroke-width="1"/>
+<ellipse cx="234" cy="227" rx="390" ry="276" fill="url(#teal)"/>
+<ellipse cx="788" cy="232" rx="376" ry="296" fill="url(#ice)"/>
+<rect x="0" y="0" width="1000" height="480" rx="0" fill="url(#dots)" stroke="none" stroke-width="1"/>
+<text x="240" y="65" text-anchor="middle" font-size="49" font-weight="700" fill="#59f4cd">PC または VPS</text>
+<text x="761" y="65" text-anchor="middle" font-size="49" font-weight="700" fill="#65c4ff">Telegram</text>
+<text x="240" y="109" text-anchor="middle" font-size="28" font-weight="400" fill="#f6faff">価格の確認と履歴の保存</text>
+<text x="760" y="109" text-anchor="middle" font-size="28" font-weight="400" fill="#f6faff">外出先からスマホで操作</text>
+<g transform="translate(41 217) scale(0.9)">
+<ellipse cx="180" cy="230" rx="185" ry="7" fill="#020b1c" opacity=".65"/>
+<rect x="17" y="0" width="326" height="220" rx="16" fill="#020d22" stroke="url(#steel)" stroke-width="5"/>
+<rect x="28" y="13" width="304" height="194" rx="7" fill="url(#display)" stroke="none" stroke-width="1"/>
+<circle cx="180" cy="7" r="2" fill="#90adcf" stroke="none" stroke-width="1"/>
+<path d="M46 81H314" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M46 113H314" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M46 145H314" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M46 177H314" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M82 65V188" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M131 65V188" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M180 65V188" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M229 65V188" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M278 65V188" fill="none" stroke="#23506e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(43 20) scale(0.36)">
+<path d="M7 99 Q24 81 18 70 C-16 43 11 2 47 3 Q70 3 79 32 L64 69 Q56 83 72 99Z" fill="#0b1736" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M21 29 C37 5 65 11 67 38 L62 72 Q47 85 25 69 Q-4 52 21 29" fill="#fff9f2" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M32 39 Q40 19 56 30 Q43 27 32 39" fill="#00dfb3" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="48" cy="36" r="7" fill="#071632" stroke="none" stroke-width="1"/>
+<circle cx="50" cy="33" r="2" fill="white" stroke="none" stroke-width="1"/>
+<path d="M40 54 Q57 58 63 38 Q68 23 76 28 L96 43 Q101 47 96 52 Q80 71 62 73 Q46 69 40 54" fill="#ff6018" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M40 54 Q48 62 70 58 Q87 54 89 60 Q67 82 49 67Z" fill="#ffc22d" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="90" cy="47" r="2.7" fill="#071632" stroke="none" stroke-width="1"/>
+</g>
+<text x="88" y="47" text-anchor="start" font-size="23" font-weight="700" fill="#f6faff">PricePuffin</text>
+<circle cx="303" cy="39" r="6" fill="#59f4cd" stroke="none" stroke-width="1"/>
+<path d="M46 92 L75 98 L92 82 L115 109 L146 104 L170 141 L191 126 L220 135 L251 105 L276 117 L310 168 V194 H46Z" fill="url(#chart)" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M46 92 L75 98 L92 82 L115 109 L146 104 L170 141 L191 126 L220 135 L251 105 L276 117 L310 168" fill="none" stroke="#59f4cd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="310" cy="168" r="10" fill="#15516a" stroke="#59f4cd" stroke-width="3"/>
+<circle cx="310" cy="168" r="4" fill="#fff" stroke="none" stroke-width="1"/>
+<path d="M0 217 H360 L354 225 Q347 230 337 230 H23 Q10 230 6 225Z" fill="url(#steel)" stroke="#bdd9ec" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M149 217H211L205 222H155Z" fill="#506782" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(704 170) scale(1.01)">
+<rect x="0" y="0" width="161" height="290" rx="26" fill="#030d22" stroke="url(#steel)" stroke-width="5"/>
+<rect x="8" y="8" width="145" height="274" rx="20" fill="url(#display)" stroke="none" stroke-width="1"/>
+<rect x="56" y="12" width="48" height="10" rx="6" fill="#020c1a" stroke="none" stroke-width="1"/>
+<g transform="translate(81 69) scale(0.65)">
+<circle cx="0" cy="0" r="50" fill="url(#sky)" stroke="#96e8ff" stroke-width="2"/>
+<path d="M-34 -3 L28 -28 Q33 -30 31 -22 L21 26 Q20 32 15 28 L-5 13 L-13 21 L-17 7 L-34 1 Q-38 -1 -34 -3" fill="#fff" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-17 7 L20 -18 L-6 11 L-13 21Z" fill="#b1dfff" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<rect x="51" y="116" width="91" height="33" rx="12" fill="#2383de" stroke="none" stroke-width="1"/>
+<text x="96" y="139" text-anchor="middle" font-size="20" font-weight="700" fill="#f6faff">/prices</text>
+<rect x="17" y="164" width="126" height="81" rx="13" fill="#f0f8ff" stroke="none" stroke-width="1"/>
+<g transform="translate(24 172) scale(0.27)">
+<path d="M7 99 Q24 81 18 70 C-16 43 11 2 47 3 Q70 3 79 32 L64 69 Q56 83 72 99Z" fill="#0b1736" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M21 29 C37 5 65 11 67 38 L62 72 Q47 85 25 69 Q-4 52 21 29" fill="#fff9f2" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M32 39 Q40 19 56 30 Q43 27 32 39" fill="#00dfb3" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="48" cy="36" r="7" fill="#071632" stroke="none" stroke-width="1"/>
+<circle cx="50" cy="33" r="2" fill="white" stroke="none" stroke-width="1"/>
+<path d="M40 54 Q57 58 63 38 Q68 23 76 28 L96 43 Q101 47 96 52 Q80 71 62 73 Q46 69 40 54" fill="#ff6018" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M40 54 Q48 62 70 58 Q87 54 89 60 Q67 82 49 67Z" fill="#ffc22d" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="90" cy="47" r="2.7" fill="#071632" stroke="none" stroke-width="1"/>
+</g>
+<text x="55" y="192" text-anchor="start" font-size="15" font-weight="700" fill="#071632">PricePuffin</text>
+<text x="81" y="227" text-anchor="middle" font-size="27" font-weight="700" fill="#04705c">↓  $85</text>
+<rect x="57" y="270" width="47" height="4" rx="2" fill="#c7d9e7" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(96 182) scale(1)">
+<path d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#59f4cd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(340 193) scale(0.6)">
+<path d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#59f4cd" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(898 219) scale(1)">
+<path d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#65c4ff" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(661 414) scale(0.75)">
+<path d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#65c4ff" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="530" y="253" text-anchor="middle" font-size="28" font-weight="700" fill="#f6faff">コマンド</text>
+<path d="M673 278H385" fill="none" stroke="#65c4ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M398 268L385 278L398 288" fill="none" stroke="#65c4ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="530" y="349" text-anchor="middle" font-size="28" font-weight="700" fill="#f6faff">通知</text>
+<path d="M385 374H673" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M660 364L673 374L660 384" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M0 483H1000V1084H0Z" fill="#08172e"/>
+<rect x="0" y="483" width="500" height="5" rx="0" fill="#59f4cd" stroke="none" stroke-width="1"/>
+<rect x="500" y="483" width="500" height="5" rx="0" fill="#65c4ff" stroke="none" stroke-width="1"/>
+<path d="M500 488V1061" fill="none" stroke="#2c4461" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="57" cy="538" r="23" fill="#59f4cd" stroke="none" stroke-width="1"/>
+<text x="57" y="547" text-anchor="middle" font-size="27" font-weight="700" fill="#071632">1</text>
+<text x="95" y="548" text-anchor="start" font-size="30" font-weight="700" fill="#f6faff">Windows の準備</text>
+<text x="36" y="589" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">すべてのユーザー向けに Chrome</text>
+<text x="36" y="621" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">または Edge をインストールし、</text>
+<text x="36" y="653" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">ZIP を展開します。</text>
+<circle cx="557" cy="538" r="23" fill="#65c4ff" stroke="none" stroke-width="1"/>
+<text x="557" y="547" text-anchor="middle" font-size="27" font-weight="700" fill="#071632">2</text>
+<text x="595" y="548" text-anchor="start" font-size="30" font-weight="700" fill="#f6faff">ボットを作成</text>
+<text x="536" y="589" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">@BotFather に /newbot を送り、</text>
+<text x="536" y="621" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">トークンをコピーします。</text>
+<path d="M34 680H466 M534 680H966" fill="none" stroke="#29405b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="57" cy="728" r="23" fill="#59f4cd" stroke="none" stroke-width="1"/>
+<text x="57" y="737" text-anchor="middle" font-size="27" font-weight="700" fill="#071632">3</text>
+<text x="95" y="738" text-anchor="start" font-size="30" font-weight="700" fill="#f6faff">Install.cmd を起動</text>
+<text x="36" y="779" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">管理者として実行し、タイムゾー</text>
+<text x="36" y="811" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">ンを選んでトークンを貼り付けま</text>
+<text x="36" y="843" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">す。</text>
+<circle cx="557" cy="728" r="23" fill="#65c4ff" stroke="none" stroke-width="1"/>
+<text x="557" y="737" text-anchor="middle" font-size="27" font-weight="700" fill="#071632">4</text>
+<text x="595" y="738" text-anchor="start" font-size="30" font-weight="700" fill="#f6faff">チャットを連携</text>
+<text x="536" y="779" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">3 分以内にインストーラーのリン</text>
+<text x="536" y="811" text-anchor="start" font-size="25.5" font-weight="400" fill="#c6d8ed">クを開き「開始」をタップします。</text>
+<path d="M34 870H466 M534 870H966" fill="none" stroke="#29405b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="57" cy="918" r="23" fill="#59f4cd" stroke="none" stroke-width="1"/>
+<text x="57" y="927" text-anchor="middle" font-size="27" font-weight="700" fill="#071632">5</text>
+<text x="95" y="928" text-anchor="start" font-size="30" font-weight="700" fill="#f6faff">PASS を確認</text>
+<text x="36" y="969" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">PC の電源とネット接続を維持し、</text>
+<text x="36" y="1001" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">スリープを無効にします。</text>
+<circle cx="557" cy="918" r="23" fill="#65c4ff" stroke="none" stroke-width="1"/>
+<text x="557" y="927" text-anchor="middle" font-size="27" font-weight="700" fill="#071632">6</text>
+<text x="595" y="928" text-anchor="start" font-size="30" font-weight="700" fill="#f6faff">商品を追加</text>
+<text x="536" y="969" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">歓迎メッセージが届いたら</text>
+<text x="536" y="1001" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">/newpage を送り、リンクを入力</text>
+<text x="536" y="1033" text-anchor="start" font-size="26" font-weight="400" fill="#c6d8ed">して商品を選び、保存します。</text>
+</g>
+</svg>

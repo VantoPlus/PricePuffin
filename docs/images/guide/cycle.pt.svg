@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="699" viewBox="0 0 1000 699" lang="pt" role="img" aria-labelledby="title desc" font-family="Arial, Liberation Sans, sans-serif">
+<title id="title">PricePuffin · Configuração / Consulta / Avisos</title><desc id="desc">Configuração · Consulta · Avisos · No chat do bot · Nos horários definidos · No Telegram · Primeira consulta · O bot envia os preços iniciais. · Preço alterado · Cada mudança fica no histórico. O bot avisa se a condição for atendida. · Sem alteração · O bot aguarda a próxima consulta.</desc>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop offset="0.000" stop-color="#0c2043" stop-opacity="1"/><stop offset="0.500" stop-color="#091831" stop-opacity="1"/><stop offset="1.000" stop-color="#061329" stop-opacity="1"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop offset="0.000" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.333" stop-color="#7a99b9" stop-opacity="1"/><stop offset="0.667" stop-color="#355473" stop-opacity="1"/><stop offset="1.000" stop-color="#d9f8ff" stop-opacity="1"/></linearGradient>
+<linearGradient id="display" x2="0" y2="1"><stop offset="0.000" stop-color="#133861" stop-opacity="1"/><stop offset="1.000" stop-color="#091b39" stop-opacity="1"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop offset="0.000" stop-color="#3778cf" stop-opacity="1"/><stop offset="0.500" stop-color="#1550b8" stop-opacity="1"/><stop offset="1.000" stop-color="#0b2561" stop-opacity="1"/></linearGradient>
+<linearGradient id="aqua" x2="0" y2="1"><stop offset="0.000" stop-color="#85ffec" stop-opacity="1"/><stop offset="0.500" stop-color="#1fe8b3" stop-opacity="1"/><stop offset="1.000" stop-color="#04827e" stop-opacity="1"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0.000" stop-color="#73ddff" stop-opacity="1"/><stop offset="0.500" stop-color="#339beb" stop-opacity="1"/><stop offset="1.000" stop-color="#115acc" stop-opacity="1"/></linearGradient>
+<linearGradient id="gold" x2="0" y2="1"><stop offset="0.000" stop-color="#fff6a1" stop-opacity="1"/><stop offset="0.500" stop-color="#ffb032" stop-opacity="1"/><stop offset="1.000" stop-color="#ff692b" stop-opacity="1"/></linearGradient>
+<linearGradient id="polar" x2="1" y2="0"><stop offset="0.000" stop-color="#0e3442" stop-opacity="1"/><stop offset="0.500" stop-color="#0e243f" stop-opacity="1"/><stop offset="1.000" stop-color="#102b57" stop-opacity="1"/></linearGradient>
+<linearGradient id="chart" x2="0" y2="1"><stop offset="0.000" stop-color="#1ae7be" stop-opacity="0.6"/><stop offset="1.000" stop-color="#1ae7be" stop-opacity="0"/></linearGradient>
+<radialGradient id="teal"><stop stop-color="#10f4ca" stop-opacity=".31"/><stop offset="1" stop-color="#10f4ca" stop-opacity="0"/></radialGradient>
+<radialGradient id="ice"><stop stop-color="#3094ff" stop-opacity=".31"/><stop offset="1" stop-color="#3094ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun"><stop stop-color="#ff9b38" stop-opacity=".31"/><stop offset="1" stop-color="#ff9b38" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#a2d6ff" fill-opacity=".14"/></pattern><clipPath id="frame"><rect width="1000" height="699" rx="32"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="1000" height="699" rx="0" fill="url(#bg)" stroke="none" stroke-width="1"/>
+<ellipse cx="170" cy="145" rx="255" ry="229" fill="url(#ice)"/>
+<ellipse cx="500" cy="179" rx="227" ry="220" fill="url(#teal)"/>
+<ellipse cx="835" cy="177" rx="200" ry="184" fill="url(#sun)"/>
+<rect x="0" y="0" width="1000" height="355" rx="0" fill="url(#dots)" stroke="none" stroke-width="1"/>
+<g transform="translate(32 17) scale(0.49)">
+<path d="M7 99 Q24 81 18 70 C-16 43 11 2 47 3 Q70 3 79 32 L64 69 Q56 83 72 99Z" fill="#0b1736" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M21 29 C37 5 65 11 67 38 L62 72 Q47 85 25 69 Q-4 52 21 29" fill="#fff9f2" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M32 39 Q40 19 56 30 Q43 27 32 39" fill="#00dfb3" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="48" cy="36" r="7" fill="#071632" stroke="none" stroke-width="1"/>
+<circle cx="50" cy="33" r="2" fill="white" stroke="none" stroke-width="1"/>
+<path d="M40 54 Q57 58 63 38 Q68 23 76 28 L96 43 Q101 47 96 52 Q80 71 62 73 Q46 69 40 54" fill="#ff6018" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M40 54 Q48 62 70 58 Q87 54 89 60 Q67 82 49 67Z" fill="#ffc22d" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="90" cy="47" r="2.7" fill="#071632" stroke="none" stroke-width="1"/>
+</g>
+<text x="90" y="55" text-anchor="start" font-size="31" font-weight="700" fill="#f6faff">PricePuffin</text>
+<path d="M290 44H720L744 32 766 54 801 21 842 50 870 43H954" fill="none" stroke="#44769a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="956" cy="43" r="5" fill="#59f4cd" stroke="none" stroke-width="1"/>
+<g transform="translate(172 170) scale(1.28)">
+<circle cx="0" cy="0" r="50" fill="url(#sky)" stroke="#96e8ff" stroke-width="2"/>
+<path d="M-34 -3 L28 -28 Q33 -30 31 -22 L21 26 Q20 32 15 28 L-5 13 L-13 21 L-17 7 L-34 1 Q-38 -1 -34 -3" fill="#fff" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-17 7 L20 -18 L-6 11 L-13 21Z" fill="#b1dfff" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(828 171) scale(1.18)">
+<circle cx="0" cy="35" r="15" fill="#ff9437" stroke="none" stroke-width="1"/>
+<rect x="-6" y="-54" width="12" height="18" rx="6" fill="#ffaf36" stroke="none" stroke-width="1"/>
+<path d="M-45 29 Q-33 16 -33 -4 C-33 -53 33 -53 33 -4 Q33 16 45 29 Q47 36 40 36H-40Q-47 36 -45 29Z" fill="url(#gold)" stroke="#ffdd91" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-21 -4 Q-21 -21 -9 -24" fill="none" stroke="#fff1b4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-50 -7 Q-52 -22 -41 -35 M50 -7 Q52 -22 41 -35" fill="none" stroke="#ffce68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(500 172) scale(1)">
+<path d="M-84 16 A85 85 0 0 1 70 -48" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M50 -47L72 -46L73 -67" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M84 -16 A85 85 0 0 1 -70 48" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M-50 47L-72 46L-73 67" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="0" cy="0" r="57" fill="#0c373f" stroke="#3acfb7" stroke-width="2"/>
+<rect x="-34" y="-3" width="19" height="28" rx="5" fill="url(#aqua)" stroke="none" stroke-width="1"/>
+<rect x="-10" y="-23" width="19" height="48" rx="5" fill="url(#aqua)" stroke="none" stroke-width="1"/>
+<rect x="14" y="-13" width="19" height="38" rx="5" fill="url(#aqua)" stroke="none" stroke-width="1"/>
+</g>
+<path d="M274 173H377" fill="none" stroke="#65c4ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M364 163L377 173L364 183" fill="none" stroke="#65c4ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M623 173H726" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M713 163L726 173L713 183" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(237 112) scale(0.86)">
+<path d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#65c4ff" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(104 215) scale(0.58)">
+<path d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#65c4ff" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(899 191) scale(0.75)">
+<path d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#ffbb58" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g transform="translate(769 123) scale(0.64)">
+<path d="M0 -12 Q1 -1 10 0 Q1 1 0 12 Q-1 1 -10 0 Q-1 -1 0 -12" fill="#ffbb58" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="172" y="305" text-anchor="middle" font-size="37" font-weight="700" fill="#f6faff">Configuração</text>
+<text x="172" y="344" text-anchor="middle" font-size="27" font-weight="400" fill="#65c4ff">No chat do bot</text>
+<text x="500" y="305" text-anchor="middle" font-size="37" font-weight="700" fill="#f6faff">Consulta</text>
+<text x="500" y="344" text-anchor="middle" font-size="27" font-weight="400" fill="#59f4cd">Nos horários definidos</text>
+<text x="828" y="305" text-anchor="middle" font-size="37" font-weight="700" fill="#f6faff">Avisos</text>
+<text x="828" y="344" text-anchor="middle" font-size="27" font-weight="400" fill="#ffbb58">No Telegram</text>
+<path d="M36 373H964" fill="none" stroke="#325273" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(64 423) scale(1)">
+<path d="M-20 0H19 M0 -19 V20" fill="none" stroke="#65c4ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="0" cy="0" r="25" fill="none" stroke="#65c4ff" stroke-width="2"/>
+</g>
+<text x="111" y="433" text-anchor="start" font-size="29" font-weight="700" fill="#65c4ff">Primeira consulta</text>
+<path d="M376 423H405" fill="none" stroke="#c6d8ed" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M392 413L405 423L392 433" fill="none" stroke="#c6d8ed" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="430" y="432" text-anchor="start" font-size="27" font-weight="400" fill="#f6faff">O bot envia os preços iniciais.</text>
+<path d="M36 473H964" fill="none" stroke="#325273" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(64 527) scale(1)">
+<path d="M-24 -7L-10 8L3 -5L22 14M22 -2V14H6" fill="none" stroke="#59f4cd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="111" y="537" text-anchor="start" font-size="29" font-weight="700" fill="#59f4cd">Preço alterado</text>
+<path d="M376 527H405" fill="none" stroke="#c6d8ed" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M392 517L405 527L392 537" fill="none" stroke="#c6d8ed" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="430" y="519" text-anchor="start" font-size="27" font-weight="400" fill="#f6faff">Cada mudança fica no histórico. O bot</text>
+<text x="430" y="553" text-anchor="start" font-size="27" font-weight="400" fill="#f6faff">avisa se a condição for atendida.</text>
+<path d="M36 581H964" fill="none" stroke="#325273" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(64 631) scale(1)">
+<circle cx="0" cy="0" r="23" fill="none" stroke="#c6d8ed" stroke-width="3"/>
+<path d="M0 -13V0L12 6" fill="none" stroke="#c6d8ed" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="111" y="641" text-anchor="start" font-size="29" font-weight="700" fill="#c6d8ed">Sem alteração</text>
+<path d="M376 631H405" fill="none" stroke="#c6d8ed" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M392 621L405 631L392 641" fill="none" stroke="#c6d8ed" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="430" y="640" text-anchor="start" font-size="27" font-weight="400" fill="#f6faff">O bot aguarda a próxima consulta.</text>
+</g>
+</svg>

@@ -4,6 +4,32 @@
 
 [English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · **简体中文** · [한국어](GUIDE-0.9.1.ko.md) · [日本語](GUIDE-0.9.1.ja.md)
 
+## 工作原理
+
+在与机器人的私聊中添加链接并选择商品。你可以为每个来源单独设置币种、检查间隔和检查时段。
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/cycle-mobile.zh.svg">
+  <img src="../images/guide/cycle.zh.svg" width="100%" alt="设置 → 检查价格 → 接收提醒 · 按计划自动检查">
+</picture>
+
+默认情况下，每次价格变动时机器人都会提醒你。设置目标价后，只有在满足目标价条件时才会收到提醒。所有价格变动仍会保存在历史记录中。
+
+<p align="center">
+  <img src="../images/PricePuffin.zh.gif" width="600" alt="Telegram 提醒示例 · SSD, BTC, ETH">
+</p>
+
+## 首次使用
+
+在负责检查价格的电脑或 VPS 上下载 [Windows 版 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip)。保持设备开机并联网，关闭睡眠模式。你可以用手机管理机器人。
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.zh.svg">
+  <img src="../images/guide/start.zh.svg" width="100%" alt="电脑或 VPS — 检查价格并保存历史记录 · Telegram — 出门在外也能用手机管理">
+</picture>
+
+只在安装程序中粘贴令牌。Windows 重启后，PricePuffin 会自动启动。向机器人发送 `/language` 即可选择简体中文。
+
 ## 安装
 
 Windows 11 x64 · Windows Server 2022 x64 · Chrome / Edge

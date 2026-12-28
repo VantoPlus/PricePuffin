@@ -18,19 +18,29 @@ The history button stays linked to this specific item, even after you switch pag
 
 ## How it works
 
-```mermaid
-flowchart LR
-  A["Private chat"] --> B["Page schedules"]
-  B --> C["Browser check"]
-  C --> D{"Price changed?"}
-  D -->|Yes| E["Log and alert"]
-  D -->|First reading| F["Initial prices"]
-  D -->|No| G["Wait"]
-  E --> A
-  F --> A
-```
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/cycle-mobile.en.svg">
+  <img src="../images/guide/cycle.en.svg" width="100%" alt="Set up → Price checks → Alerts · On a schedule">
+</picture>
 
 Each source has its own interval, currency and item list. Setup starts with no sources.
+
+By default, each price change triggers an alert. With a target price, the bot alerts you only when the target condition is met. History records every change.
+
+<p align="center">
+  <img src="../images/PricePuffin.gif" width="600" alt="Telegram alerts · SSD, BTC, ETH">
+</p>
+
+## Getting started
+
+Download [PricePuffin for Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) on the PC or VPS that will check prices. Keep it online and awake. You can manage the bot from your phone.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.en.svg">
+  <img src="../images/guide/start.en.svg" width="100%" alt="PC or VPS — Checks prices and saves history · Telegram — Manage checks on the go">
+</picture>
+
+Paste the token only into the installer. PricePuffin starts automatically when Windows restarts. Send `/language` to your bot to change languages.
 
 ## Price detection
 

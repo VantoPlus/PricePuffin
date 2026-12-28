@@ -4,6 +4,32 @@
 
 [English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · **RU** · [简体中文](GUIDE-0.9.1.zh.md) · [한국어](GUIDE-0.9.1.ko.md) · [日本語](GUIDE-0.9.1.ja.md)
 
+## Как это работает
+
+В личном чате с ботом добавьте ссылку и выберите товары. Для каждого источника можно отдельно задать валюту, интервал и часы проверок.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/cycle-mobile.ru.svg">
+  <img src="../images/guide/cycle.ru.svg" width="100%" alt="Настройка → Проверка цен → Уведомления · По расписанию">
+</picture>
+
+По умолчанию бот сообщает о каждом изменении цены. Если задать целевую цену, уведомления будут приходить только при её достижении. В истории сохранятся все изменения.
+
+<p align="center">
+  <img src="../images/PricePuffin.ru.gif" width="600" alt="Примеры уведомлений в Telegram · SSD, BTC, ETH">
+</p>
+
+## Первый запуск
+
+Скачайте [PricePuffin для Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) на компьютер или VPS, который будет проверять цены. Оставьте его включённым, с доступом в интернет и без перехода в спящий режим. Управлять ботом можно с телефона.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.ru.svg">
+  <img src="../images/guide/start.ru.svg" width="100%" alt="ПК или VPS — Здесь PricePuffin проверяет цены и хранит историю · Telegram — Управляйте ботом с телефона, где бы вы ни были">
+</picture>
+
+Вставляйте токен только в установщик. После перезагрузки Windows PricePuffin запустится автоматически. Чтобы выбрать русский язык, отправьте боту `/language`.
+
 ## Установка
 
 Windows 11 x64 · Windows Server 2022 x64 · Chrome / Edge

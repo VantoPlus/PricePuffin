@@ -4,6 +4,32 @@
 
 [English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · **한국어** · [日本語](GUIDE-0.9.1.ja.md)
 
+## 작동 방식
+
+봇과의 개인 채팅에서 링크를 추가하고 상품을 선택하세요. 출처별로 통화, 확인 주기, 확인 시간대를 설정할 수 있습니다.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/cycle-mobile.ko.svg">
+  <img src="../images/guide/cycle.ko.svg" width="100%" alt="설정 → 가격 확인 → 알림 · 설정한 일정에 따라">
+</picture>
+
+기본적으로 봇은 가격이 바뀔 때마다 알려 줍니다. 목표 가격을 설정하면 해당 조건이 충족될 때만 알림을 받습니다. 모든 가격 변동은 내역에 기록됩니다.
+
+<p align="center">
+  <img src="../images/PricePuffin.ko.gif" width="600" alt="Telegram 알림 예시 · SSD, BTC, ETH">
+</p>
+
+## 처음 시작하기
+
+가격을 확인할 PC 또는 VPS에 [Windows용 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip)을 다운로드하세요. 컴퓨터를 켜 둔 채 인터넷 연결을 유지하고 절전 모드를 끄세요. 휴대폰으로 봇을 관리할 수 있습니다.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.ko.svg">
+  <img src="../images/guide/start.ko.svg" width="100%" alt="PC 또는 VPS — 가격 확인 및 내역 저장 · Telegram — 외출 중에도 휴대폰으로 관리">
+</picture>
+
+토큰은 설치 프로그램에만 붙여 넣으세요. Windows를 다시 시작하면 PricePuffin이 자동으로 실행됩니다. 봇에게 `/language`를 보내 한국어를 선택하세요.
+
 ## 설치
 
 Windows 11 x64 · Windows Server 2022 x64 · Chrome / Edge

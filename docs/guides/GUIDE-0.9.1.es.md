@@ -4,6 +4,32 @@
 
 [English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · **Español** · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · [한국어](GUIDE-0.9.1.ko.md) · [日本語](GUIDE-0.9.1.ja.md)
 
+## Cómo funciona
+
+Añade un enlace en el chat privado con el bot y elige los productos. Para cada fuente puedes definir la moneda, el intervalo y el horario de las consultas.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/cycle-mobile.es.svg">
+  <img src="../images/guide/cycle.es.svg" width="100%" alt="Configuración → Consulta → Avisos · Según tu horario">
+</picture>
+
+De forma predeterminada, el bot te avisa de cada cambio de precio. Si fijas un precio objetivo, solo recibirás un aviso cuando se cumpla la condición. El historial conserva todos los cambios.
+
+<p align="center">
+  <img src="../images/PricePuffin.es.gif" width="600" alt="Ejemplos de avisos en Telegram · SSD, BTC, ETH">
+</p>
+
+## Primeros pasos
+
+Descarga [PricePuffin para Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) en el PC o VPS que consultará los precios. Mantenlo encendido y conectado a Internet y desactiva la suspensión. Puedes controlar el bot desde el móvil.
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.es.svg">
+  <img src="../images/guide/start.es.svg" width="100%" alt="PC o VPS — Consulta precios y guarda el historial · Telegram — Control desde el móvil estés donde estés">
+</picture>
+
+Pega el token solo en el instalador. PricePuffin se inicia automáticamente al reiniciar Windows. Envía `/language` al bot para elegir español.
+
 ## Instalación
 
 Windows 11 x64 · Windows Server 2022 x64 · Chrome / Edge

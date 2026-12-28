@@ -4,6 +4,32 @@
 
 [English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · [한국어](GUIDE-0.9.1.ko.md) · **日本語**
 
+## 仕組み
+
+ボットとの個別チャットでリンクを追加し、商品を選びます。情報源ごとに通貨、確認間隔、確認する時間帯を設定できます。
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/cycle-mobile.ja.svg">
+  <img src="../images/guide/cycle.ja.svg" width="100%" alt="設定 → 価格の確認 → 通知 · 指定した間隔で実行">
+</picture>
+
+初期設定では価格が変わるたびにボットから通知が届きます。目標価格を設定すると、条件を満たしたときだけ通知が届きます。すべての価格変動は履歴に残ります。
+
+<p align="center">
+  <img src="../images/PricePuffin.ja.gif" width="600" alt="Telegram の通知例 · SSD, BTC, ETH">
+</p>
+
+## 初めて使う方へ
+
+価格を確認する PC または VPS に [Windows 版 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) をダウンロードします。電源とインターネット接続を維持し、スリープを無効にしてください。ボットの操作はスマートフォンからもできます。
+
+<picture>
+  <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.ja.svg">
+  <img src="../images/guide/start.ja.svg" width="100%" alt="PC または VPS — 価格の確認と履歴の保存 · Telegram — 外出先からスマホで操作">
+</picture>
+
+トークンはインストーラーにだけ貼り付けてください。Windows の再起動時に PricePuffin が自動で起動します。ボットに `/language` を送ると日本語を選べます。
+
 ## インストール
 
 Windows 11 x64 · Windows Server 2022 x64 · Chrome / Edge
