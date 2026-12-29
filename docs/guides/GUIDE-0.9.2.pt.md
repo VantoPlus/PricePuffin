@@ -1,8 +1,8 @@
-# PricePuffin 0.9.1 · Guia do usuário
+# PricePuffin 0.9.2 · Guia do usuário
 
 [← PricePuffin](../../docs/languages/README.pt.md)　·　[Configurar o bot do Telegram](TELEGRAM.pt.md)
 
-[English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · **Português** · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · [한국어](GUIDE-0.9.1.ko.md) · [日本語](GUIDE-0.9.1.ja.md)
+[English](GUIDE-0.9.2.md) · [Deutsch](GUIDE-0.9.2.de.md) · [Français](GUIDE-0.9.2.fr.md) · [Español](GUIDE-0.9.2.es.md) · **Português** · [RU](GUIDE-0.9.2.ru.md) · [简体中文](GUIDE-0.9.2.zh.md) · [한국어](GUIDE-0.9.2.ko.md) · [日本語](GUIDE-0.9.2.ja.md)
 
 ## Como funciona
 
@@ -21,7 +21,7 @@ Por padrão, o bot avisa sempre que o preço muda. Se você definir um preço-al
 
 ## Primeiros passos
 
-Baixe o [PricePuffin para Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) no PC ou VPS que verificará os preços. Mantenha o computador ligado e conectado à internet e desative a suspensão. Você pode controlar o bot pelo celular.
+Baixe o [PricePuffin para Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip) no PC ou VPS que verificará os preços. Mantenha o computador ligado e conectado à internet e desative a suspensão. Você pode controlar o bot pelo celular.
 
 <picture>
   <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.pt.svg">
@@ -45,6 +45,8 @@ Envie `/coincodex`. Confira os preços do bitcoin e do ether em USD. Salve para 
 Com `/newpage` informe um nome, uma URL HTTPS pública, um intervalo de 5 a 10.080 minutos e a moeda. Tente a detecção automática. São sugeridos até 20 itens. Digite os demais nomes ou trechos únicos, um por linha, em quantas mensagens precisar. Confira os resultados e salve. Voltar retorna à etapa anterior e `/cancel` descarta a entrada.
 
 ## Detecção de preços
+
+O PricePuffin agora pode detectar preços que aparecem na página principal após o carregamento de uma página incorporada do mesmo site.
 
 Preços sem símbolo usam a moeda escolhida. Outra moeda explícita é rejeitada. São mantidas de 0 a 8 casas decimais, inclusive zeros finais em texto. Valores mais precisos são ignorados. Alterar apenas a formatação não gera alerta. Para distinguir valores e quantidades, informe em linhas separadas os seletores CSS do bloco do produto, do nome e do preço. A detecção automática ignora preços riscados e resultados ambíguos. Não há suporte para páginas com login ou CAPTCHA. Em caso de HTTP 403, tente outra fonte.
 
@@ -156,7 +158,7 @@ Arquivar interrompe as verificações e mantém os preços. Em **Ver arquivo**, 
 
 Use /settings para alterar o idioma e o fuso horário mesmo sem páginas ativas. Para configurar uma página, selecione-a em /pages. Toque em **Notificação de teste** (/push), saia da conversa e bloqueie o telefone. O bot enviará uma mensagem em 15 segundos. Se não aparecer, permita notificações do Telegram na tela de bloqueio e ative as desta conversa.
 
-Com a versão 0.9.0 em execução, extraia a 0.9.1 em outra pasta e execute Install.cmd como administrador. O instalador faz uma cópia dos arquivos substituídos, das configurações e do histórico antes de reiniciar o mesmo bot. Não compartilhe a cópia.
+Com a versão 0.9.0 ou 0.9.1 em execução, extraia a 0.9.2 em outra pasta e execute Install.cmd como administrador. O instalador faz uma cópia dos arquivos substituídos, das configurações e do histórico antes de reiniciar o mesmo bot. Não compartilhe a cópia.
 
 Em **Ver arquivo**, toque em **Excluir para sempre** ao lado da página e confirme. Para excluir todas as páginas arquivadas, inclusive as de outras telas, escolha **Esvaziar arquivo** → **Excluir tudo para sempre**.
 

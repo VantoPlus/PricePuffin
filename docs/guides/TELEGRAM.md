@@ -1,6 +1,6 @@
 # PricePuffin · Create and customize your Telegram bot
 
-[← PricePuffin](../../README.md)　·　[User guide](GUIDE-0.9.1.md)
+[← PricePuffin](../../README.md)　·　[User guide](GUIDE-0.9.2.md)
 
 **English** · [Deutsch](TELEGRAM.de.md) · [Français](TELEGRAM.fr.md) · [Español](TELEGRAM.es.md) · [Português](TELEGRAM.pt.md) · [RU](TELEGRAM.ru.md) · [简体中文](TELEGRAM.zh.md) · [한국어](TELEGRAM.ko.md) · [日本語](TELEGRAM.ja.md)
 
@@ -38,8 +38,8 @@ Archiving stops checks and keeps prices. In **View Archive**, tap a page and the
 
 Open **Settings** (/settings) even with no active pages to change the language or time zone. For a specific page, select it under /pages. Tap **Test notification** (/push), leave the chat and lock the phone. After 15 seconds the bot sends a separate message. If no banner appears, allow Telegram notifications on the lock screen and unmute this chat.
 
-[**Managing tracked pages** · **Delete Forever** · **Empty Archive**](GUIDE-0.9.1.md#tracking)
+[**Managing tracked pages** · **Delete Forever** · **Empty Archive**](GUIDE-0.9.2.md#tracking)
 
-[How to find CSS selectors](GUIDE-0.9.1.md#css-help)
+[How to find CSS selectors](GUIDE-0.9.2.md#css-help)
 
-[User guide](GUIDE-0.9.1.md)　·　[← PricePuffin](../../README.md)
+[User guide](GUIDE-0.9.2.md)　·　[← PricePuffin](../../README.md)

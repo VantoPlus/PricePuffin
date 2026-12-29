@@ -1,6 +1,6 @@
 # PricePuffin · Создание и оформление Telegram-бота
 
-[← PricePuffin](../../docs/languages/README.ru.md)　·　[Руководство пользователя](GUIDE-0.9.1.ru.md)
+[← PricePuffin](../../docs/languages/README.ru.md)　·　[Руководство пользователя](GUIDE-0.9.2.ru.md)
 
 [English](TELEGRAM.md) · [Deutsch](TELEGRAM.de.md) · [Français](TELEGRAM.fr.md) · [Español](TELEGRAM.es.md) · [Português](TELEGRAM.pt.md) · **RU** · [简体中文](TELEGRAM.zh.md) · [한국어](TELEGRAM.ko.md) · [日本語](TELEGRAM.ja.md)
 
@@ -38,8 +38,8 @@
 
 В разделе **Настройки** (/settings) можно изменить язык и часовой пояс даже без активных страниц. Для настройки конкретной страницы выберите её в /pages. Нажмите **Тестовое уведомление** (/push), выйдите из чата и заблокируйте телефон. Через 15 секунд бот отправит отдельное сообщение. Если баннера нет, разрешите уведомления Telegram на экране блокировки и включите их для этого чата.
 
-[**Управление отслеживанием** · **Удалить навсегда** · **Очистить архив**](GUIDE-0.9.1.ru.md#tracking)
+[**Управление отслеживанием** · **Удалить навсегда** · **Очистить архив**](GUIDE-0.9.2.ru.md#tracking)
 
-[Как найти CSS-селекторы](GUIDE-0.9.1.ru.md#css-help)
+[Как найти CSS-селекторы](GUIDE-0.9.2.ru.md#css-help)
 
-[Руководство пользователя](GUIDE-0.9.1.ru.md)　·　[← PricePuffin](../../docs/languages/README.ru.md)
+[Руководство пользователя](GUIDE-0.9.2.ru.md)　·　[← PricePuffin](../../docs/languages/README.ru.md)

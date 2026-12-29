@@ -168,7 +168,7 @@ test('Child rejects unsafe URL without loading Playwright in parent or echoing s
   await assert.rejects(runScan({ url: 'http://example.com', telegram: { token: 'NEVER_ECHO' } }), {
     message: 'Use an HTTPS URL without a username or password',
   });
-  assert.ok(!require.cache[require.resolve('playwright-core')]);
+  assert.ok(!require.cache[require.resolve('playwright-core', {paths:[require('node:path').join(__dirname,'../src')]})]);
 });
 
 test('Offline checks fail closed without a cached page', async () => {
@@ -284,7 +284,7 @@ test('Ordering page permits a provider child but blocks unrelated frame navigati
     });
     const result = await scan(c);
     assert.deepEqual(result.map((row) => row.amount), ['27.49', '38.49']);
-    const report = JSON.parse(fs.readFileSync(path.join(dir, 'PricePuffin-0.9.1.json')));
+    const report = JSON.parse(fs.readFileSync(path.join(dir, 'PricePuffin-0.9.2.json')));
     assert.equal(report.providerFramesAllowed, 1);
     assert.deepEqual(report.policyBlocks.map((block) => block.group), ['external']);
   });

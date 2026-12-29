@@ -477,7 +477,7 @@ function record(s, c, rows, at = Date.now(), manual = false, testRun = false) {
 
 function status(s, c) {
   return [
-    'PricePuffin 0.9.1 · ' + (s.paused ? 'paused' : s.issue ? 'check failed' : 'running'),
+    'PricePuffin 0.9.2 · ' + (s.paused ? 'paused' : s.issue ? 'check failed' : 'running'),
     source(c),
     'Last check — ' + time(s.checked, s.timeZone),
     'Last complete check — ' + time(s.good, s.timeZone),

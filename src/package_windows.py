@@ -4,6 +4,7 @@ import hashlib
 import json
 import os
 import tempfile
+import time
 import urllib.request
 import zipfile
 
@@ -34,25 +35,37 @@ with tempfile.TemporaryDirectory() as temp:
     if json.loads((dep / 'package.json').read_text())['version'] != '1.62.1':
         raise ValueError('Run npm ci --prefix src')
     with zipfile.ZipFile(output, 'x', zipfile.ZIP_DEFLATED) as kit:
+        stamp = time.gmtime(int(os.environ.get('SOURCE_DATE_EPOCH', time.time())))[:6]
+
+        def put(name, data):
+            entry = zipfile.ZipInfo(Path(name).as_posix(), stamp)
+            entry.create_system = 3
+            entry.external_attr = 0o100644 << 16
+            kit.writestr(entry, data, compress_type=zipfile.ZIP_DEFLATED)
+
+        def add(path, name):
+            put(name, path.read_bytes())
+
         with zipfile.ZipFile(node_zip) as runtime_files:
-            kit.writestr('node.exe', runtime_files.read(node + '/node.exe'))
-            kit.writestr('NODE-LICENSE.txt', runtime_files.read(node + '/LICENSE'))
-        kit.write(python_zip, 'python-runtime.zip')
-        for name in ('Install.cmd Install.ps1 monitor.js privacy.js logic.js network.js scanner.js pages.js '
+            put('node.exe', runtime_files.read(node + '/node.exe'))
+            put('NODE-LICENSE.txt', runtime_files.read(node + '/LICENSE'))
+        add(python_zip, 'python-runtime.zip')
+        for name in ('Install.cmd Install.ps1 monitor.js privacy.js logic.js network.js scanner.js public-suffixes.txt pages.js '
                      'traffic.js telegram.js tables.js pair.js i18n.js languages.gz '
                      'tables.pyz config.example.json').split():
-            kit.write(src / name, name)
-        kit.write(src / 'config.example.json', 'config.json')
-        for file in dep.rglob('*'):
+            add(src / name, name)
+        add(src / 'config.example.json', 'config.json')
+        for file in sorted(dep.rglob('*'), key=lambda p: p.as_posix()):
             if file.is_file():
-                kit.write(file, file.relative_to(src))
+                add(file, file.relative_to(src))
         for name in ['price.xls', 'price.xlsx']:
-            kit.write(root / 'tests/fixtures' / name, 'fixtures/' + name)
+            add(root / 'tests/fixtures' / name, 'fixtures/' + name)
         for name in ['README.md', 'LICENSE', '.github/workflows/verify.yml']:
-            kit.write(root / name, name)
-        for folder, pattern in [('languages','README.*.md'), ('guides',f'GUIDE-{version}*.md'), ('guides','TELEGRAM*.md'), ('images','PricePuffin*.png')]:
-            for file in (root / 'docs' / folder).glob(pattern):
-                kit.write(file, file.relative_to(root))
+            add(root / name, name)
+        for folder, pattern in [('languages','README.*.md'), ('guides',f'GUIDE-{version}*.md'), ('guides','TELEGRAM*.md'), ('images','PricePuffin*.png'),
+                                ('images','PricePuffin*.gif'), ('images/guide','*.svg')]:
+            for file in sorted((root / 'docs' / folder).glob(pattern), key=lambda p: p.name):
+                add(file, file.relative_to(root))
     with zipfile.ZipFile(output) as kit:
         if kit.testzip():
             raise ValueError('Damaged archive')

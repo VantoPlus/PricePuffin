@@ -1,6 +1,6 @@
 # PricePuffin · Telegram-Bot erstellen und gestalten
 
-[← PricePuffin](../../docs/languages/README.de.md)　·　[Benutzerhandbuch](GUIDE-0.9.1.de.md)
+[← PricePuffin](../../docs/languages/README.de.md)　·　[Benutzerhandbuch](GUIDE-0.9.2.de.md)
 
 [English](TELEGRAM.md) · **Deutsch** · [Français](TELEGRAM.fr.md) · [Español](TELEGRAM.es.md) · [Português](TELEGRAM.pt.md) · [RU](TELEGRAM.ru.md) · [简体中文](TELEGRAM.zh.md) · [한국어](TELEGRAM.ko.md) · [日本語](TELEGRAM.ja.md)
 
@@ -38,8 +38,8 @@ Die Archivierung stoppt Prüfungen und erhält die Preise. Unter **Archiv öffne
 
 Unter **Einstellungen** (/settings) ändern Sie Sprache und Zeitzone auch ohne aktive Seiten. Eine einzelne Seite wählen Sie unter /pages. Tippen Sie auf **Testbenachrichtigung** (/push), verlassen Sie den Chat und sperren Sie das Telefon. Nach 15 Sekunden sendet der Bot eine Nachricht. Falls kein Hinweis erscheint, erlauben Sie Telegram auf dem Sperrbildschirm und aktivieren Sie Benachrichtigungen für diesen Chat.
 
-[**Überwachung verwalten** · **Endgültig löschen** · **Archiv leeren**](GUIDE-0.9.1.de.md#tracking)
+[**Überwachung verwalten** · **Endgültig löschen** · **Archiv leeren**](GUIDE-0.9.2.de.md#tracking)
 
-[CSS-Selektoren finden](GUIDE-0.9.1.de.md#css-help)
+[CSS-Selektoren finden](GUIDE-0.9.2.de.md#css-help)
 
-[Benutzerhandbuch](GUIDE-0.9.1.de.md)　·　[← PricePuffin](../../docs/languages/README.de.md)
+[Benutzerhandbuch](GUIDE-0.9.2.de.md)　·　[← PricePuffin](../../docs/languages/README.de.md)

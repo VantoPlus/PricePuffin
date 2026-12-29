@@ -1,8 +1,8 @@
 ![PricePuffin — Price alerts in Telegram by VantoPlus](../images/PricePuffin-cover.png)
 
 <p align="center">
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20PricePuffin%200.9.1-00796B?style=for-the-badge" alt="Скачать PricePuffin 0.9.1"></a><br>
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><strong>Windows x64 · ZIP · 51.3 MiB</strong></a>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C%20PricePuffin%200.9.2-00796B?style=for-the-badge" alt="Скачать PricePuffin 0.9.2"></a><br>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><strong>Windows x64 · ZIP</strong></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 # PricePuffin · Узнайте об изменении цены в Telegram
 
-**0.9.1 · Предварительная версия**　 [Руководство пользователя](../guides/GUIDE-0.9.1.ru.md)　·　[Как настроить Telegram-бота](../guides/TELEGRAM.ru.md)　·　[MIT](../../LICENSE)
+**0.9.2 · Предварительная версия**　 [Руководство пользователя](../guides/GUIDE-0.9.2.ru.md)　·　[Как настроить Telegram-бота](../guides/TELEGRAM.ru.md)　·　[MIT](../../LICENSE)
 
 Ваш поставщик регулярно обновляет прайс-лист на веб-странице или в файле Excel? Следите за курсом биткоина или эфира? Надоело вручную проверять изменения цен?
 
@@ -63,6 +63,8 @@
 
 **HTML　·　XLS　·　XLSX　·　CSV　·　TSV　·　JSON**
 
+Теперь PricePuffin может находить цены, которые появляются на основной странице после загрузки вложенной страницы того же сайта.
+
 Подходят открытые страницы без входа и CAPTCHA. Для файлов нужна прямая ссылка с расширением без перенаправлений. Используйте первый лист со столбцами «Товар» и «Цена». Для JSON нужен массив объектов с полями name и price. Формулы не пересчитываются.
 
 📄 XLS / XLSX / CSV / TSV / JSON　·　≤ 5 MiB　·　≤ 20 000 строк
@@ -73,11 +75,11 @@
 
 В разделе **Настройки** (/settings) можно изменить язык и часовой пояс даже без активных страниц. Для настройки конкретной страницы выберите её в /pages. Нажмите **Тестовое уведомление** (/push), выйдите из чата и заблокируйте телефон. Через 15 секунд бот отправит отдельное сообщение. Если баннера нет, разрешите уведомления Telegram на экране блокировки и включите их для этого чата.
 
-Для обновления работающей версии 0.9.0 распакуйте 0.9.1 в отдельную папку и запустите Install.cmd от имени администратора. Установщик сохранит копии заменяемых файлов, настроек и истории, затем перезапустит прежнего бота. Не передавайте резервную копию другим людям.
+Для обновления работающей версии 0.9.0 или 0.9.1 распакуйте 0.9.2 в отдельную папку и запустите Install.cmd от имени администратора. Установщик сохранит копии заменяемых файлов, настроек и истории, затем перезапустит прежнего бота. Не передавайте резервную копию другим людям.
 
-[**Управление отслеживанием** · **Удалить навсегда** · **Очистить архив**](../guides/GUIDE-0.9.1.ru.md#tracking)
+[**Управление отслеживанием** · **Удалить навсегда** · **Очистить архив**](../guides/GUIDE-0.9.2.ru.md#tracking)
 
-[Как найти CSS-селекторы](../guides/GUIDE-0.9.1.ru.md#css-help)
+[Как найти CSS-селекторы](../guides/GUIDE-0.9.2.ru.md#css-help)
 
 ## Установка на компьютер или VPS с Windows
 
@@ -89,7 +91,7 @@
 
 **Запустите `Install.cmd` от имени администратора. Node.js и Python уже в комплекте. Отдельно устанавливать их или Microsoft Excel не нужно.**
 
-[Руководство пользователя →](../guides/GUIDE-0.9.1.ru.md)
+[Руководство пользователя →](../guides/GUIDE-0.9.2.ru.md)
 
 ---
 

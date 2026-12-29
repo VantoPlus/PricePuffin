@@ -1,6 +1,6 @@
 # PricePuffin · Telegram 봇 만들기와 프로필 설정
 
-[← PricePuffin](../../docs/languages/README.ko.md)　·　[사용 설명서](GUIDE-0.9.1.ko.md)
+[← PricePuffin](../../docs/languages/README.ko.md)　·　[사용 설명서](GUIDE-0.9.2.ko.md)
 
 [English](TELEGRAM.md) · [Deutsch](TELEGRAM.de.md) · [Français](TELEGRAM.fr.md) · [Español](TELEGRAM.es.md) · [Português](TELEGRAM.pt.md) · [RU](TELEGRAM.ru.md) · [简体中文](TELEGRAM.zh.md) · **한국어** · [日本語](TELEGRAM.ja.md)
 
@@ -38,8 +38,8 @@ Windows 설치 압축 파일을 풀고 PricePuffin 전용 봇을 만드세요.
 
 활성 페이지가 없어도 /settings에서 언어와 시간대를 바꿀 수 있습니다. 개별 설정은 /pages에서 페이지를 선택하세요. **테스트 알림**(/push)을 누른 뒤 채팅을 닫고 화면을 잠그세요. 15초 후 봇이 메시지를 보냅니다. 알림이 표시되지 않으면 Telegram 잠금 화면 알림과 이 채팅의 알림을 켜세요.
 
-[**추적 페이지 관리** · **영구 삭제** · **보관함 비우기**](GUIDE-0.9.1.ko.md#tracking)
+[**추적 페이지 관리** · **영구 삭제** · **보관함 비우기**](GUIDE-0.9.2.ko.md#tracking)
 
-[CSS 선택기 찾는 방법](GUIDE-0.9.1.ko.md#css-help)
+[CSS 선택기 찾는 방법](GUIDE-0.9.2.ko.md#css-help)
 
-[사용 설명서](GUIDE-0.9.1.ko.md)　·　[← PricePuffin](../../docs/languages/README.ko.md)
+[사용 설명서](GUIDE-0.9.2.ko.md)　·　[← PricePuffin](../../docs/languages/README.ko.md)

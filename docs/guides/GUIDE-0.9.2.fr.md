@@ -1,8 +1,8 @@
-# PricePuffin 0.9.1 · Guide d’utilisation
+# PricePuffin 0.9.2 · Guide d’utilisation
 
 [← PricePuffin](../../docs/languages/README.fr.md)　·　[Configurer le bot Telegram](TELEGRAM.fr.md)
 
-[English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · **Français** · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · [한국어](GUIDE-0.9.1.ko.md) · [日本語](GUIDE-0.9.1.ja.md)
+[English](GUIDE-0.9.2.md) · [Deutsch](GUIDE-0.9.2.de.md) · **Français** · [Español](GUIDE-0.9.2.es.md) · [Português](GUIDE-0.9.2.pt.md) · [RU](GUIDE-0.9.2.ru.md) · [简体中文](GUIDE-0.9.2.zh.md) · [한국어](GUIDE-0.9.2.ko.md) · [日本語](GUIDE-0.9.2.ja.md)
 
 ## Comment ça marche ?
 
@@ -21,7 +21,7 @@ Par défaut, le bot signale chaque changement de prix. Si vous fixez un prix cib
 
 ## Première utilisation
 
-Téléchargez [PricePuffin pour Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) sur le PC ou le VPS qui vérifiera les prix. Laissez-le allumé et connecté à Internet et désactivez la mise en veille. Vous pouvez piloter le bot depuis votre téléphone.
+Téléchargez [PricePuffin pour Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip) sur le PC ou le VPS qui vérifiera les prix. Laissez-le allumé et connecté à Internet et désactivez la mise en veille. Vous pouvez piloter le bot depuis votre téléphone.
 
 <picture>
   <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.fr.svg">
@@ -45,6 +45,8 @@ Envoyez `/coincodex`. Vérifiez les cours du bitcoin et de l’ether en USD. Enr
 Avec `/newpage` indiquez un nom, une adresse HTTPS publique, un intervalle de 5 à 10 080 minutes et la devise. Essayez la détection automatique. Le bot propose jusqu’à 20 articles. Saisissez les autres noms ou fragments distinctifs à raison d’un par ligne, en plusieurs messages si nécessaire. Vérifiez chaque résultat et enregistrez. Retour revient à l’étape précédente et `/cancel` annule la saisie.
 
 ## Détection des prix
+
+PricePuffin peut désormais détecter les prix qui apparaissent sur la page principale après le chargement d’une page intégrée du même site.
 
 Sans symbole, la devise choisie s’applique. Toute autre devise indiquée est refusée. Les prix conservent de 0 à 8 décimales, y compris les zéros finaux du texte. Les valeurs plus précises sont ignorées. Un simple changement de format ne déclenche aucune alerte. En présence de plusieurs montants ou quantités, indiquez sur trois lignes les sélecteurs CSS du bloc produit, du nom et du prix. La détection automatique écarte les prix barrés et les résultats ambigus. Les pages avec connexion ou CAPTCHA ne sont pas prises en charge. En cas de HTTP 403, essayez une autre source.
 
@@ -156,7 +158,7 @@ L’archivage arrête les contrôles et conserve les prix. Dans **Ouvrir les arc
 
 La commande /settings permet de régler la langue et le fuseau horaire même sans page active. Pour configurer une page, sélectionnez-la dans /pages. Touchez **Notification de test** (/push), quittez la discussion et verrouillez le téléphone. Le bot envoie un message après 15 secondes. Si rien ne s’affiche, autorisez les notifications de Telegram sur l’écran verrouillé et activez celles de cette discussion.
 
-Pendant que 0.9.0 fonctionne, extrayez 0.9.1 dans un dossier séparé et lancez Install.cmd en tant qu’administrateur. Le programme sauvegarde les fichiers remplacés, les paramètres et l’historique, puis relance le même bot. Ne partagez pas cette sauvegarde.
+Pendant que 0.9.0 ou 0.9.1 fonctionne, extrayez 0.9.2 dans un dossier séparé et lancez Install.cmd en tant qu’administrateur. Le programme sauvegarde les fichiers remplacés, les paramètres et l’historique, puis relance le même bot. Ne partagez pas cette sauvegarde.
 
 Dans **Ouvrir les archives**, choisissez **Supprimer définitivement** à côté de la page et confirmez. Pour supprimer toutes les pages archivées, y compris celles des autres écrans, choisissez **Vider les archives** → **Tout supprimer définitivement**.
 

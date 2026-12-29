@@ -1,8 +1,8 @@
 ![PricePuffin — Price alerts in Telegram by VantoPlus](../images/PricePuffin-cover.png)
 
 <p align="center">
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><img src="https://img.shields.io/badge/PricePuffin%200.9.1%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-00796B?style=for-the-badge" alt="PricePuffin 0.9.1 다운로드"></a><br>
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><strong>Windows x64 · ZIP · 51.3 MiB</strong></a>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><img src="https://img.shields.io/badge/PricePuffin%200.9.2%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-00796B?style=for-the-badge" alt="PricePuffin 0.9.2 다운로드"></a><br>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><strong>Windows x64 · ZIP</strong></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 # PricePuffin · 가격 변동을 텔레그램으로 받아보세요
 
-**0.9.1 · 미리보기**　 [사용 설명서](../guides/GUIDE-0.9.1.ko.md)　·　[Telegram 봇 설정 방법](../guides/TELEGRAM.ko.md)　·　[MIT](../../LICENSE)
+**0.9.2 · 미리보기**　 [사용 설명서](../guides/GUIDE-0.9.2.ko.md)　·　[Telegram 봇 설정 방법](../guides/TELEGRAM.ko.md)　·　[MIT](../../LICENSE)
 
 공급업체가 웹페이지나 Excel 파일에서 가격표를 자주 바꾸나요? 비트코인이나 이더의 시세를 확인하시나요? 가격 변동을 매번 직접 확인하기 번거로우신가요?
 
@@ -61,6 +61,8 @@
 
 **HTML　·　XLS　·　XLSX　·　CSV　·　TSV　·　JSON**
 
+이제 PricePuffin은 같은 사이트에서 삽입한 페이지가 로드된 후 기본 페이지에 표시되는 가격도 인식할 수 있습니다.
+
 로그인이나 CAPTCHA가 없는 공개 페이지를 사용하세요. 파일은 확장자가 있고 리디렉션이 없는 직접 링크가 필요합니다. 첫 시트에 Name과 Price 열을 사용하세요. JSON은 name과 price 필드가 있는 객체 배열을 지원합니다. 수식은 다시 계산하지 않습니다.
 
 📄 XLS / XLSX / CSV / TSV / JSON　·　≤ 5 MiB　·　≤ 20 000 행
@@ -71,11 +73,11 @@
 
 활성 페이지가 없어도 /settings에서 언어와 시간대를 바꿀 수 있습니다. 개별 설정은 /pages에서 페이지를 선택하세요. **테스트 알림**(/push)을 누른 뒤 채팅을 닫고 화면을 잠그세요. 15초 후 봇이 메시지를 보냅니다. 알림이 표시되지 않으면 Telegram 잠금 화면 알림과 이 채팅의 알림을 켜세요.
 
-0.9.0이 실행 중일 때 0.9.1을 별도 폴더에 풀고 Install.cmd를 관리자 권한으로 실행하세요. 교체할 파일과 설정, 기록을 백업한 후 기존 봇을 다시 시작합니다. 백업은 공유하지 마세요.
+0.9.0 또는 0.9.1이 실행 중일 때 0.9.2를 별도 폴더에 풀고 Install.cmd를 관리자 권한으로 실행하세요. 교체할 파일과 설정, 기록을 백업한 후 기존 봇을 다시 시작합니다. 백업은 공유하지 마세요.
 
-[**추적 페이지 관리** · **영구 삭제** · **보관함 비우기**](../guides/GUIDE-0.9.1.ko.md#tracking)
+[**추적 페이지 관리** · **영구 삭제** · **보관함 비우기**](../guides/GUIDE-0.9.2.ko.md#tracking)
 
-[CSS 선택기 찾는 방법](../guides/GUIDE-0.9.1.ko.md#css-help)
+[CSS 선택기 찾는 방법](../guides/GUIDE-0.9.2.ko.md#css-help)
 
 ## Windows PC 또는 VPS에서 실행
 
@@ -87,7 +89,7 @@
 
 **관리자 권한으로 `Install.cmd`를 실행하세요. Node.js와 Python이 포함되어 있으므로 두 프로그램과 Microsoft Excel을 따로 설치할 필요가 없습니다.**
 
-[사용 설명서 →](../guides/GUIDE-0.9.1.ko.md)
+[사용 설명서 →](../guides/GUIDE-0.9.2.ko.md)
 
 ---
 

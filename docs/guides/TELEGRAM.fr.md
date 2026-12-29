@@ -1,6 +1,6 @@
 # PricePuffin · Créer et personnaliser son bot Telegram
 
-[← PricePuffin](../../docs/languages/README.fr.md)　·　[Guide d’utilisation](GUIDE-0.9.1.fr.md)
+[← PricePuffin](../../docs/languages/README.fr.md)　·　[Guide d’utilisation](GUIDE-0.9.2.fr.md)
 
 [English](TELEGRAM.md) · [Deutsch](TELEGRAM.de.md) · **Français** · [Español](TELEGRAM.es.md) · [Português](TELEGRAM.pt.md) · [RU](TELEGRAM.ru.md) · [简体中文](TELEGRAM.zh.md) · [한국어](TELEGRAM.ko.md) · [日本語](TELEGRAM.ja.md)
 
@@ -38,8 +38,8 @@ L’archivage arrête les contrôles et conserve les prix. Dans **Ouvrir les arc
 
 La commande /settings permet de régler la langue et le fuseau horaire même sans page active. Pour configurer une page, sélectionnez-la dans /pages. Touchez **Notification de test** (/push), quittez la discussion et verrouillez le téléphone. Le bot envoie un message après 15 secondes. Si rien ne s’affiche, autorisez les notifications de Telegram sur l’écran verrouillé et activez celles de cette discussion.
 
-[**Gestion du suivi** · **Supprimer définitivement** · **Vider les archives**](GUIDE-0.9.1.fr.md#tracking)
+[**Gestion du suivi** · **Supprimer définitivement** · **Vider les archives**](GUIDE-0.9.2.fr.md#tracking)
 
-[Trouver les sélecteurs CSS](GUIDE-0.9.1.fr.md#css-help)
+[Trouver les sélecteurs CSS](GUIDE-0.9.2.fr.md#css-help)
 
-[Guide d’utilisation](GUIDE-0.9.1.fr.md)　·　[← PricePuffin](../../docs/languages/README.fr.md)
+[Guide d’utilisation](GUIDE-0.9.2.fr.md)　·　[← PricePuffin](../../docs/languages/README.fr.md)

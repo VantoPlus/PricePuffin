@@ -1,8 +1,8 @@
 ![PricePuffin — Price alerts in Telegram by VantoPlus](docs/images/PricePuffin-cover.png)
 
 <p align="center">
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><img src="https://img.shields.io/badge/Download%20PricePuffin%200.9.1-00796B?style=for-the-badge" alt="Download PricePuffin 0.9.1"></a><br>
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><strong>Windows x64 · ZIP · 51.3 MiB</strong></a>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><img src="https://img.shields.io/badge/Download%20PricePuffin%200.9.2-00796B?style=for-the-badge" alt="Download PricePuffin 0.9.2"></a><br>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><strong>Windows x64 · ZIP</strong></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 # PricePuffin · Get price changes in Telegram
 
-**0.9.1 · Public Preview**　 [User guide](docs/guides/GUIDE-0.9.1.md)　·　[Telegram bot setup](docs/guides/TELEGRAM.md)　·　[MIT](LICENSE)
+**0.9.2 · Public Preview**　 [User guide](docs/guides/GUIDE-0.9.2.md)　·　[Telegram bot setup](docs/guides/TELEGRAM.md)　·　[MIT](LICENSE)
 
 Does your supplier regularly update a price list on a web page or in an Excel file? Do you track the price of Bitcoin or Ether? Tired of checking for price changes by hand?
 
@@ -61,6 +61,8 @@ Each source has its own interval from 5 minutes to 7 days. Checks run around the
 
 **HTML　·　XLS　·　XLSX　·　CSV　·　TSV　·　JSON**
 
+PricePuffin can now detect prices that appear on the main page after an embedded page from the same site loads.
+
 Use public pages without login or CAPTCHA. Direct file links must end in a supported extension and return the file without redirects. Use the first worksheet with Name and Price columns. JSON accepts an array of objects with name and price. Formulas are not recalculated.
 
 📄 XLS / XLSX / CSV / TSV / JSON　·　≤ 5 MiB　·　≤ 20 000 rows
@@ -71,11 +73,11 @@ Archiving stops checks and keeps prices. In **View Archive**, tap a page and the
 
 Open **Settings** (/settings) even with no active pages to change the language or time zone. For a specific page, select it under /pages. Tap **Test notification** (/push), leave the chat and lock the phone. After 15 seconds the bot sends a separate message. If no banner appears, allow Telegram notifications on the lock screen and unmute this chat.
 
-To upgrade a running 0.9.0 installation, extract 0.9.1 into a separate folder and run Install.cmd as administrator. Setup backs up the application files it replaces, settings and history, then restarts the same bot. Keep the backup private.
+To upgrade a running 0.9.0 or 0.9.1 installation, extract 0.9.2 into a separate folder and run Install.cmd as administrator. Setup backs up the application files it replaces, settings and history, then restarts the same bot. Keep the backup private.
 
-[**Managing tracked pages** · **Delete Forever** · **Empty Archive**](docs/guides/GUIDE-0.9.1.md#tracking)
+[**Managing tracked pages** · **Delete Forever** · **Empty Archive**](docs/guides/GUIDE-0.9.2.md#tracking)
 
-[How to find CSS selectors](docs/guides/GUIDE-0.9.1.md#css-help)
+[How to find CSS selectors](docs/guides/GUIDE-0.9.2.md#css-help)
 
 ## Run it on your Windows PC or VPS
 
@@ -87,7 +89,7 @@ Keep your computer online and awake. Settings and history stay on it. Commands a
 
 **Run `Install.cmd` as administrator. The kit includes Node.js and Python. You don’t need to install either one or Microsoft Excel.**
 
-[User guide →](docs/guides/GUIDE-0.9.1.md)
+[User guide →](docs/guides/GUIDE-0.9.2.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # PricePuffin · 创建并设置 Telegram 机器人
 
-[← PricePuffin](../../docs/languages/README.zh.md)　·　[用户指南](GUIDE-0.9.1.zh.md)
+[← PricePuffin](../../docs/languages/README.zh.md)　·　[用户指南](GUIDE-0.9.2.zh.md)
 
 [English](TELEGRAM.md) · [Deutsch](TELEGRAM.de.md) · [Français](TELEGRAM.fr.md) · [Español](TELEGRAM.es.md) · [Português](TELEGRAM.pt.md) · [RU](TELEGRAM.ru.md) · **简体中文** · [한국어](TELEGRAM.ko.md) · [日本語](TELEGRAM.ja.md)
 
@@ -38,8 +38,8 @@
 
 即使没有正在监控的页面，也可以通过 /settings 更改语言和时区。在 /pages 中选择页面来调整其设置。点击**测试通知**（/push），退出聊天并锁屏。机器人会在 15 秒后单独发送消息。如果没有提示，请允许 Telegram 在锁屏时显示通知，并开启此聊天的通知。
 
-[**管理跟踪页面** · **永久删除** · **清空归档**](GUIDE-0.9.1.zh.md#tracking)
+[**管理跟踪页面** · **永久删除** · **清空归档**](GUIDE-0.9.2.zh.md#tracking)
 
-[如何找到 CSS 选择器](GUIDE-0.9.1.zh.md#css-help)
+[如何找到 CSS 选择器](GUIDE-0.9.2.zh.md#css-help)
 
-[用户指南](GUIDE-0.9.1.zh.md)　·　[← PricePuffin](../../docs/languages/README.zh.md)
+[用户指南](GUIDE-0.9.2.zh.md)　·　[← PricePuffin](../../docs/languages/README.zh.md)

@@ -1,8 +1,8 @@
-# PricePuffin 0.9.1 · Installation and Telegram commands
+# PricePuffin 0.9.2 · Installation and Telegram commands
 
 [← PricePuffin](../../README.md)　·　[Telegram bot setup](TELEGRAM.md)
 
-**English** · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · [한국어](GUIDE-0.9.1.ko.md) · [日本語](GUIDE-0.9.1.ja.md)
+**English** · [Deutsch](GUIDE-0.9.2.de.md) · [Français](GUIDE-0.9.2.fr.md) · [Español](GUIDE-0.9.2.es.md) · [Português](GUIDE-0.9.2.pt.md) · [RU](GUIDE-0.9.2.ru.md) · [简体中文](GUIDE-0.9.2.zh.md) · [한국어](GUIDE-0.9.2.ko.md) · [日本語](GUIDE-0.9.2.ja.md)
 
 ## Example alert
 
@@ -33,7 +33,7 @@ By default, each price change triggers an alert. With a target price, the bot al
 
 ## Getting started
 
-Download [PricePuffin for Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) on the PC or VPS that will check prices. Keep it online and awake. You can manage the bot from your phone.
+Download [PricePuffin for Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip) on the PC or VPS that will check prices. Keep it online and awake. You can manage the bot from your phone.
 
 <picture>
   <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.en.svg">
@@ -43,6 +43,8 @@ Download [PricePuffin for Windows](https://github.com/VantoPlus/PricePuffin/rele
 Paste the token only into the installer. PricePuffin starts automatically when Windows restarts. Send `/language` to your bot to change languages.
 
 ## Price detection
+
+PricePuffin can now detect prices that appear on the main page after an embedded page from the same site loads.
 
 Choose the currency for each source. A price without a currency symbol uses this setting. A conflicting explicit currency is rejected. For unmarked values, use CSS to select just the price cell if auto-detection cannot distinguish it from quantities. PricePuffin preserves zero to eight decimal places, including trailing zeros in text. Extra digits are rejected. A formatting change alone does not trigger an alert. Spreadsheet numbers may omit display-only zeros. Use text cells to preserve them.
 
@@ -118,7 +120,7 @@ The original source is available under the [MIT license](../../LICENSE). Copyrig
 
 Use `/menu` to open the main menu. Back returns to the parent screen or previous setup step. Cancel discards unfinished setup.
 
-## Time zone and scan hours in 0.9.1
+## Time zone and scan hours in 0.9.2
 
 On first setup press Enter to accept the detected Windows zone, or enter an IANA name or UTC offset. Detection falls back to UTC. Updates keep the saved chat zone. In Telegram, /timezone → Use system time zone copies the current host zone. Named zones follow seasonal time changes.
 
@@ -193,7 +195,7 @@ Archiving stops checks and keeps prices. In **View Archive**, tap a page and the
 
 Open **Settings** (/settings) even with no active pages to change the language or time zone. For a specific page, select it under /pages. Tap **Test notification** (/push), leave the chat and lock the phone. After 15 seconds the bot sends a separate message. If no banner appears, allow Telegram notifications on the lock screen and unmute this chat.
 
-To upgrade a running 0.9.0 installation, extract 0.9.1 into a separate folder and run Install.cmd as administrator. Setup backs up the application files it replaces, settings and history, then restarts the same bot. Keep the backup private.
+To upgrade a running 0.9.0 or 0.9.1 installation, extract 0.9.2 into a separate folder and run Install.cmd as administrator. Setup backs up the application files it replaces, settings and history, then restarts the same bot. Keep the backup private.
 
 In **View Archive**, choose **Delete Forever** next to a page, then confirm. To delete every archived page, including those on other screens, choose **Empty Archive** → **Delete All Forever**.
 

@@ -53,8 +53,8 @@ function report(s, pollError = '') {
     .join('\n');
   return {
     at: stamp(),
-    version: '0.9.1',
-    menuReady: s.menuLocale === '0.9.1-' + s.language,
+    version: '0.9.2',
+    menuReady: s.menuLocale === '0.9.2-' + s.language,
     ok:
       (!!running.length || !pages.length) && !pending && running.every((p) => !p.issue) && !pollError && !s.sendError,
     details,
@@ -313,15 +313,15 @@ async function main() {
       api = client(c.telegram.token);
       version = updated;
       save(s);
-      log('PricePuffin 0.9.1 · configuration loaded');
+      log('PricePuffin 0.9.2 · configuration loaded');
     }
-    if (s.menuLocale !== '0.9.1-' + s.language && Date.now() >= refreshMenu) {
+    if (s.menuLocale !== '0.9.2-' + s.language && Date.now() >= refreshMenu) {
       try {
         await api('setMyCommands', {
           scope: { type: 'chat', chat_id: c.telegram.chat_id },
           commands: localizedCommands(commands, s.language),
         });
-        s.menuLocale = '0.9.1-' + s.language;
+        s.menuLocale = '0.9.2-' + s.language;
         save(s);
       } catch {
         log('WARN Telegram menu');

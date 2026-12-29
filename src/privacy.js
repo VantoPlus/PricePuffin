@@ -38,7 +38,7 @@ function clearArtifacts(dir, pages = []) {
   // Retain hashed visit timestamps so deletion cannot bypass request limits.
   for (const name of fs.readdirSync(dir)) {
     if (keep.has(name)) continue;
-    if (/^(?:run\.(?:log|old)|status\.json(?:\.tmp)?|(?:page-[a-f0-9]{64}\.gz|PricePuffin-0\.9\.[01]\.json)(?:\.[\da-f-]+\.tmp)?)$/.test(name))
+    if (/^(?:run\.(?:log|old)|status\.json(?:\.tmp)?|(?:page-[a-f0-9]{64}\.gz|PricePuffin-0\.9\.[012]\.json)(?:\.[\da-f-]+\.tmp)?)$/.test(name))
       fs.rmSync(path.join(dir, name), { force: true });
   }
 }

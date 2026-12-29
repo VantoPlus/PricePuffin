@@ -391,7 +391,7 @@ test('Purge removes temporary page data and keeps unrelated files', t => {
   const dir = fs.mkdtempSync(path.join(require('node:os').tmpdir(),'purge-'));
   t.after(() => fs.rmSync(dir,{ recursive:true,force:true }));
   for (const file of ['page-'+'a'.repeat(64)+'.gz','run.log','run.old','status.json',
-    'PricePuffin-0.9.1.json','visits.json','unrelated.txt']) fs.writeFileSync(path.join(dir,file),'test');
+    'PricePuffin-0.9.1.json','PricePuffin-0.9.2.json','visits.json','unrelated.txt']) fs.writeFileSync(path.join(dir,file),'test');
   require('../src/privacy').clearArtifacts(dir);
   assert.deepEqual(fs.readdirSync(dir).sort(),['unrelated.txt','visits.json']);
 });

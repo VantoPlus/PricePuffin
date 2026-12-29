@@ -123,7 +123,7 @@ function boot(s, c) {
     if (s.bound) throw Error('config');
     Object.assign(s, { timeZone: c.initialZone, language: c.language || 'en', bound,
       offset: c.telegram.offset, queue: [], pages: [], selected: list[0]?.id });
-    if (!list.length) enqueue(s, 'PricePuffin 0.9.1\n/newpage',
+    if (!list.length) enqueue(s, 'PricePuffin 0.9.2\n/newpage',
       [[button('Add a page', '/newpage'), button('Settings', '/settings')], [button('CoinCodex · BTC + ETH · 5 min', '/coincodex')]], 'welcome');
   }
   if (!Object.hasOwn(languages, s.language)) s.language = 'en';
@@ -216,7 +216,7 @@ function overview(s) {
   return globalReply(
     s,
     [
-      'PricePuffin 0.9.1 · Pages — ' + blocks.length,
+      'PricePuffin 0.9.2 · Pages — ' + blocks.length,
       quota(s),
       'Messages queued — ' + s.queue.length,
       ...blocks,
@@ -742,7 +742,7 @@ async function route(s, c, text, scan) {
       return chooseZone(s, arg);
     case '/start':
     case '/menu':
-      return enqueue(s, 'PricePuffin 0.9.1\nMain menu', [
+      return enqueue(s, 'PricePuffin 0.9.2\nMain menu', [
         [button('Overview', '/status')],
         [button('Pages', '/pages'), button('Add a page', '/newpage')],
         [button('Settings', '/settings'), button('View Archive', '/archives')],

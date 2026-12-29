@@ -1,8 +1,8 @@
 ![PricePuffin — Price alerts in Telegram by VantoPlus](../images/PricePuffin-cover.png)
 
 <p align="center">
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20PricePuffin%200.9.1-00796B?style=for-the-badge" alt="下载 PricePuffin 0.9.1"></a><br>
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><strong>Windows x64 · ZIP · 51.3 MiB</strong></a>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20PricePuffin%200.9.2-00796B?style=for-the-badge" alt="下载 PricePuffin 0.9.2"></a><br>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><strong>Windows x64 · ZIP</strong></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 # PricePuffin · 在 Telegram 接收价格变动提醒
 
-**0.9.1 · 预览**　 [使用指南](../guides/GUIDE-0.9.1.zh.md)　·　[设置 Telegram 机器人](../guides/TELEGRAM.zh.md)　·　[MIT](../../LICENSE)
+**0.9.2 · 预览**　 [使用指南](../guides/GUIDE-0.9.2.zh.md)　·　[设置 Telegram 机器人](../guides/TELEGRAM.zh.md)　·　[MIT](../../LICENSE)
 
 供应商经常更新网页或 Excel 文件中的报价单？也在关注比特币或以太币的价格吗？不想再手动核对价格变动？
 
@@ -61,6 +61,8 @@
 
 **HTML　·　XLS　·　XLSX　·　CSV　·　TSV　·　JSON**
 
+有些价格要等同一网站的嵌入页面加载完成后才会显示在主页面上。现在 PricePuffin 也能识别这类价格。
+
 网页需公开访问，无需登录或验证码。文件链接应带扩展名，且不能重定向。表格读取第一个工作表，列名可用 Name 和 Price。JSON 采用包含 name 和 price 字段的对象数组。程序不会重新计算公式。
 
 📄 XLS / XLSX / CSV / TSV / JSON　·　≤ 5 MiB　·　≤ 20 000 行
@@ -71,11 +73,11 @@
 
 即使没有正在监控的页面，也可以通过 /settings 更改语言和时区。在 /pages 中选择页面来调整其设置。点击**测试通知**（/push），退出聊天并锁屏。机器人会在 15 秒后单独发送消息。如果没有提示，请允许 Telegram 在锁屏时显示通知，并开启此聊天的通知。
 
-升级时请保持 0.9.0 运行，将 0.9.1 解压到单独的文件夹，以管理员身份运行 Install.cmd。安装程序会备份要替换的文件、设置和历史记录，然后重新启动原来的机器人。请勿分享备份。
+升级时请保持 0.9.0 或 0.9.1 运行，将 0.9.2 解压到单独的文件夹，以管理员身份运行 Install.cmd。安装程序会备份要替换的文件、设置和历史记录，然后重新启动原来的机器人。请勿分享备份。
 
-[**管理跟踪页面** · **永久删除** · **清空归档**](../guides/GUIDE-0.9.1.zh.md#tracking)
+[**管理跟踪页面** · **永久删除** · **清空归档**](../guides/GUIDE-0.9.2.zh.md#tracking)
 
-[如何找到 CSS 选择器](../guides/GUIDE-0.9.1.zh.md#css-help)
+[如何找到 CSS 选择器](../guides/GUIDE-0.9.2.zh.md#css-help)
 
 ## 在 Windows 电脑或 VPS 上运行
 
@@ -87,7 +89,7 @@
 
 **以管理员身份运行 `Install.cmd`。安装包已包含 Node.js 和 Python，无需另行安装这两项或 Microsoft Excel。**
 
-[使用指南 →](../guides/GUIDE-0.9.1.zh.md)
+[使用指南 →](../guides/GUIDE-0.9.2.zh.md)
 
 ---
 

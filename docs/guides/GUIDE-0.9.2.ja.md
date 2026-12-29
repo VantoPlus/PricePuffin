@@ -1,8 +1,8 @@
-# PricePuffin 0.9.1 · 利用ガイド
+# PricePuffin 0.9.2 · 利用ガイド
 
 [← PricePuffin](../../docs/languages/README.ja.md)　·　[Telegram ボットの設定方法](TELEGRAM.ja.md)
 
-[English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · [한국어](GUIDE-0.9.1.ko.md) · **日本語**
+[English](GUIDE-0.9.2.md) · [Deutsch](GUIDE-0.9.2.de.md) · [Français](GUIDE-0.9.2.fr.md) · [Español](GUIDE-0.9.2.es.md) · [Português](GUIDE-0.9.2.pt.md) · [RU](GUIDE-0.9.2.ru.md) · [简体中文](GUIDE-0.9.2.zh.md) · [한국어](GUIDE-0.9.2.ko.md) · **日本語**
 
 ## 仕組み
 
@@ -21,7 +21,7 @@
 
 ## 初めて使う方へ
 
-価格を確認する PC または VPS に [Windows 版 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) をダウンロードします。電源とインターネット接続を維持し、スリープを無効にしてください。ボットの操作はスマートフォンからもできます。
+価格を確認する PC または VPS に [Windows 版 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip) をダウンロードします。電源とインターネット接続を維持し、スリープを無効にしてください。ボットの操作はスマートフォンからもできます。
 
 <picture>
   <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.ja.svg">
@@ -45,6 +45,8 @@ Chrome または Edge をすべてのユーザー向けにインストールし�
 `/newpage` で名前、公開 HTTPS リンク、5～10080 分の間隔、通貨を指定します。まず自動検出を試します。候補は最大20件です。ほかの名前や一意に特定できる文字列を1行に1件ずつ入力します。複数のメッセージに分けられます。照合結果を確認して保存します。戻るボタンで前の手順に戻り、`/cancel` で入力を破棄します。
 
 ## 価格の検出
+
+同じサイトの埋め込みページが読み込まれた後にメインページに表示される価格も、PricePuffin で検出できるようになりました。
 
 記号がない価格には指定通貨を使用し、通貨が異なる価格は除外します。小数点以下は0～8桁で、文字列末尾のゼロを保持します。これを超える値は除外します。書式だけの変更では通知しません。金額が複数ある場合や数量との区別が難しい場合は、商品枠、名前、価格の CSS セレクターを3行に分けて入力します。自動検出では取り消し線のある価格と曖昧な結果を除外します。ログインや CAPTCHA が必要なページは対象外です。HTTP 403 の場合は別のリンクを試してください。
 
@@ -156,7 +158,7 @@ Windows x64 · Node.js 24.24.0 · NODE-LICENSE.txt · [CPython 3.14.11](https://
 
 監視中のページがなくても /settings で言語とタイムゾーンを変更できます。個別の設定は /pages でページを選択します。**テスト通知**（/push）を押し、チャットを閉じて端末をロックします。15 秒後にメッセージが届きます。表示されない場合は Telegram のロック画面通知とこのチャットの通知を有効にしてください。
 
-0.9.0 を起動したまま、別のフォルダーに 0.9.1 を展開し、管理者として Install.cmd を実行します。置き換えるファイル、設定、履歴をバックアップしてから同じボットを再起動します。バックアップは共有しないでください。
+0.9.0 または 0.9.1 を起動したまま、別のフォルダーに 0.9.2 を展開し、管理者として Install.cmd を実行します。置き換えるファイル、設定、履歴をバックアップしてから同じボットを再起動します。バックアップは共有しないでください。
 
 **アーカイブを表示**で対象ページの横にある**完全に削除**を押して確定します。他の画面も含めてアーカイブ内の全ページを削除するには、**アーカイブを空にする** → **すべて完全に削除**を選びます。
 

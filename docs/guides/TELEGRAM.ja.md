@@ -1,6 +1,6 @@
 # PricePuffin · Telegram ボットの作成とプロフィール設定
 
-[← PricePuffin](../../docs/languages/README.ja.md)　·　[利用ガイド](GUIDE-0.9.1.ja.md)
+[← PricePuffin](../../docs/languages/README.ja.md)　·　[利用ガイド](GUIDE-0.9.2.ja.md)
 
 [English](TELEGRAM.md) · [Deutsch](TELEGRAM.de.md) · [Français](TELEGRAM.fr.md) · [Español](TELEGRAM.es.md) · [Português](TELEGRAM.pt.md) · [RU](TELEGRAM.ru.md) · [简体中文](TELEGRAM.zh.md) · [한국어](TELEGRAM.ko.md) · **日本語**
 
@@ -38,8 +38,8 @@ Windows 用パッケージを展開し、PricePuffin 専用のボットを作成
 
 監視中のページがなくても /settings で言語とタイムゾーンを変更できます。個別の設定は /pages でページを選択します。**テスト通知**（/push）を押し、チャットを閉じて端末をロックします。15 秒後にメッセージが届きます。表示されない場合は Telegram のロック画面通知とこのチャットの通知を有効にしてください。
 
-[**追跡ページの管理** · **完全に削除** · **アーカイブを空にする**](GUIDE-0.9.1.ja.md#tracking)
+[**追跡ページの管理** · **完全に削除** · **アーカイブを空にする**](GUIDE-0.9.2.ja.md#tracking)
 
-[CSSセレクターの探し方](GUIDE-0.9.1.ja.md#css-help)
+[CSSセレクターの探し方](GUIDE-0.9.2.ja.md#css-help)
 
-[利用ガイド](GUIDE-0.9.1.ja.md)　·　[← PricePuffin](../../docs/languages/README.ja.md)
+[利用ガイド](GUIDE-0.9.2.ja.md)　·　[← PricePuffin](../../docs/languages/README.ja.md)

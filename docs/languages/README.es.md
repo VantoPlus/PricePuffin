@@ -1,8 +1,8 @@
 ![PricePuffin — Price alerts in Telegram by VantoPlus](../images/PricePuffin-cover.png)
 
 <p align="center">
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><img src="https://img.shields.io/badge/Descargar%20PricePuffin%200.9.1-00796B?style=for-the-badge" alt="Descargar PricePuffin 0.9.1"></a><br>
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><strong>Windows x64 · ZIP · 51.3 MiB</strong></a>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><img src="https://img.shields.io/badge/Descargar%20PricePuffin%200.9.2-00796B?style=for-the-badge" alt="Descargar PricePuffin 0.9.2"></a><br>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><strong>Windows x64 · ZIP</strong></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 # PricePuffin · Recibe avisos de precios en Telegram
 
-**0.9.1 · Vista previa**　 [Guía](../guides/GUIDE-0.9.1.es.md)　·　[Configurar el bot de Telegram](../guides/TELEGRAM.es.md)　·　[MIT](../../LICENSE)
+**0.9.2 · Vista previa**　 [Guía](../guides/GUIDE-0.9.2.es.md)　·　[Configurar el bot de Telegram](../guides/TELEGRAM.es.md)　·　[MIT](../../LICENSE)
 
 ¿Tu proveedor actualiza los precios en una página web o en un archivo de Excel? ¿Sigues el precio de bitcoin o de ether? ¿Te cansa comprobar los cambios a mano?
 
@@ -61,6 +61,8 @@ Cada fuente tiene su propio intervalo, de 5 minutos a 7 días. Las consultas fun
 
 **HTML　·　XLS　·　XLSX　·　CSV　·　TSV　·　JSON**
 
+PricePuffin ahora puede detectar los precios que aparecen en la página principal cuando se carga una página incrustada del mismo sitio.
+
 Usa páginas públicas sin inicio de sesión ni CAPTCHA. Los archivos necesitan un enlace directo con extensión y sin redirecciones. Usa la primera hoja con las columnas Name y Price. Para JSON usa una matriz de objetos con los campos name y price. Las fórmulas no se recalculan.
 
 📄 XLS / XLSX / CSV / TSV / JSON　·　≤ 5 MiB　·　≤ 20 000 filas
@@ -71,11 +73,11 @@ Archivar detiene las comprobaciones y conserva los precios. En **Ver archivo**, 
 
 En /settings puedes cambiar el idioma y la zona horaria aunque no haya páginas activas. Para configurar una página, selecciónala en /pages. Pulsa **Notificación de prueba** (/push), sal del chat y bloquea el teléfono. El bot enviará un mensaje en 15 segundos. Si no aparece, permite los avisos de Telegram en la pantalla de bloqueo y activa las notificaciones de este chat.
 
-Con 0.9.0 en ejecución, extrae 0.9.1 en otra carpeta y ejecuta Install.cmd como administrador. Se guardará una copia de los archivos que se sustituyen, los ajustes y el historial antes de reiniciar el mismo bot. No compartas la copia.
+Con 0.9.0 o 0.9.1 en ejecución, extrae 0.9.2 en otra carpeta y ejecuta Install.cmd como administrador. Se guardará una copia de los archivos que se sustituyen, los ajustes y el historial antes de reiniciar el mismo bot. No compartas la copia.
 
-[**Gestión del seguimiento** · **Eliminar definitivamente** · **Vaciar archivo**](../guides/GUIDE-0.9.1.es.md#tracking)
+[**Gestión del seguimiento** · **Eliminar definitivamente** · **Vaciar archivo**](../guides/GUIDE-0.9.2.es.md#tracking)
 
-[Cómo encontrar selectores CSS](../guides/GUIDE-0.9.1.es.md#css-help)
+[Cómo encontrar selectores CSS](../guides/GUIDE-0.9.2.es.md#css-help)
 
 ## En tu PC o VPS con Windows
 
@@ -87,7 +89,7 @@ Mantén el equipo conectado y sin suspensión. Los ajustes y el historial se gua
 
 **Ejecuta `Install.cmd` como administrador. Node.js y Python vienen incluidos. No hace falta instalarlos ni tener Excel.**
 
-[Guía →](../guides/GUIDE-0.9.1.es.md)
+[Guía →](../guides/GUIDE-0.9.2.es.md)
 
 ---
 

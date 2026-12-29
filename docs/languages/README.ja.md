@@ -1,8 +1,8 @@
 ![PricePuffin — Price alerts in Telegram by VantoPlus](../images/PricePuffin-cover.png)
 
 <p align="center">
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><img src="https://img.shields.io/badge/PricePuffin%200.9.1%20%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-00796B?style=for-the-badge" alt="PricePuffin 0.9.1 ダウンロード"></a><br>
-  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip"><strong>Windows x64 · ZIP · 51.3 MiB</strong></a>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><img src="https://img.shields.io/badge/PricePuffin%200.9.2%20%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-00796B?style=for-the-badge" alt="PricePuffin 0.9.2 ダウンロード"></a><br>
+  <a href="https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip"><strong>Windows x64 · ZIP</strong></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 # PricePuffin · 価格の変化を Telegram でお知らせ
 
-**0.9.1 · プレビュー**　 [使い方](../guides/GUIDE-0.9.1.ja.md)　·　[Telegram ボットの設定方法](../guides/TELEGRAM.ja.md)　·　[MIT](../../LICENSE)
+**0.9.2 · プレビュー**　 [使い方](../guides/GUIDE-0.9.2.ja.md)　·　[Telegram ボットの設定方法](../guides/TELEGRAM.ja.md)　·　[MIT](../../LICENSE)
 
 仕入れ先がウェブページや Excel ファイルで価格表を更新していませんか？ビットコインやイーサの価格を追っていますか？価格の変化を毎回手作業で確認するのは大変です。
 
@@ -61,6 +61,8 @@
 
 **HTML　·　XLS　·　XLSX　·　CSV　·　TSV　·　JSON**
 
+同じサイトの埋め込みページが読み込まれた後にメインページに表示される価格も、PricePuffin で検出できるようになりました。
+
 ログインや CAPTCHA が不要な公開ページを利用してください。ファイルには拡張子付きでリダイレクトのない直接リンクが必要です。最初のシートの Name 列と Price 列を使います。JSON は name と price を持つオブジェクトの配列に対応しています。数式の再計算は行いません。
 
 📄 XLS / XLSX / CSV / TSV / JSON　·　≤ 5 MiB　·　≤ 20 000 行
@@ -71,11 +73,11 @@
 
 監視中のページがなくても /settings で言語とタイムゾーンを変更できます。個別の設定は /pages でページを選択します。**テスト通知**（/push）を押し、チャットを閉じて端末をロックします。15 秒後にメッセージが届きます。表示されない場合は Telegram のロック画面通知とこのチャットの通知を有効にしてください。
 
-0.9.0 を起動したまま、別のフォルダーに 0.9.1 を展開し、管理者として Install.cmd を実行します。置き換えるファイル、設定、履歴をバックアップしてから同じボットを再起動します。バックアップは共有しないでください。
+0.9.0 または 0.9.1 を起動したまま、別のフォルダーに 0.9.2 を展開し、管理者として Install.cmd を実行します。置き換えるファイル、設定、履歴をバックアップしてから同じボットを再起動します。バックアップは共有しないでください。
 
-[**追跡ページの管理** · **完全に削除** · **アーカイブを空にする**](../guides/GUIDE-0.9.1.ja.md#tracking)
+[**追跡ページの管理** · **完全に削除** · **アーカイブを空にする**](../guides/GUIDE-0.9.2.ja.md#tracking)
 
-[CSSセレクターの探し方](../guides/GUIDE-0.9.1.ja.md#css-help)
+[CSSセレクターの探し方](../guides/GUIDE-0.9.2.ja.md#css-help)
 
 ## Windows PC または VPS で実行
 
@@ -87,7 +89,7 @@
 
 **管理者として `Install.cmd` を実行します。Node.js と Python は同梱されています。どちらも別途インストールする必要はなく、Excel も不要です。**
 
-[使い方 →](../guides/GUIDE-0.9.1.ja.md)
+[使い方 →](../guides/GUIDE-0.9.2.ja.md)
 
 ---
 

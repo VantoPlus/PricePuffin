@@ -1,8 +1,8 @@
-# PricePuffin 0.9.1 · Benutzerhandbuch
+# PricePuffin 0.9.2 · Benutzerhandbuch
 
 [← PricePuffin](../../docs/languages/README.de.md)　·　[Telegram-Bot einrichten](TELEGRAM.de.md)
 
-[English](GUIDE-0.9.1.md) · **Deutsch** · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · [한국어](GUIDE-0.9.1.ko.md) · [日本語](GUIDE-0.9.1.ja.md)
+[English](GUIDE-0.9.2.md) · **Deutsch** · [Français](GUIDE-0.9.2.fr.md) · [Español](GUIDE-0.9.2.es.md) · [Português](GUIDE-0.9.2.pt.md) · [RU](GUIDE-0.9.2.ru.md) · [简体中文](GUIDE-0.9.2.zh.md) · [한국어](GUIDE-0.9.2.ko.md) · [日本語](GUIDE-0.9.2.ja.md)
 
 ## So funktioniert es
 
@@ -21,7 +21,7 @@ Standardmäßig meldet der Bot jede Preisänderung. Wenn Sie einen Zielpreis fes
 
 ## Erste Schritte
 
-Laden Sie [PricePuffin für Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip) auf den PC oder VPS herunter, der die Preise prüft. Lassen Sie ihn eingeschaltet und online. Deaktivieren Sie den Energiesparmodus. Den Bot können Sie vom Smartphone aus steuern.
+Laden Sie [PricePuffin für Windows](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip) auf den PC oder VPS herunter, der die Preise prüft. Lassen Sie ihn eingeschaltet und online. Deaktivieren Sie den Energiesparmodus. Den Bot können Sie vom Smartphone aus steuern.
 
 <picture>
   <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.de.svg">
@@ -45,6 +45,8 @@ Senden Sie `/coincodex`. Prüfen Sie die USD-Kurse von Bitcoin und Ether. Mit Sp
 Geben Sie mit `/newpage` einen Namen, eine öffentliche HTTPS-Adresse, ein Intervall von 5 bis 10 080 Minuten und die Währung ein. Versuchen Sie zuerst die automatische Erkennung. Es erscheinen bis zu 20 Vorschläge. Geben Sie weitere Namen oder eindeutige Teile zeilenweise ein, bei Bedarf in mehreren Nachrichten. Prüfen Sie die Treffer und speichern Sie sie. Zurück führt zum vorherigen Schritt, `/cancel` verwirft die Eingabe.
 
 ## Preiserkennung
+
+PricePuffin kann jetzt auch Preise erkennen, die auf der Hauptseite erst erscheinen, wenn eine eingebettete Seite derselben Website geladen ist.
 
 Ohne Symbol gilt die gewählte Währung. Andere Währungen werden abgelehnt. Die Anzeige übernimmt 0 bis 8 Nachkommastellen einschließlich Endnullen im Text. Genauere Werte werden verworfen. Eine reine Formatänderung löst keine Meldung aus. Bei mehreren Beträgen oder Mengen geben Sie drei CSS-Selektoren für Artikelblock, Name und Preis in getrennten Zeilen ein. Die automatische Erkennung überspringt durchgestrichene oder mehrdeutige Preise. Anmeldung und CAPTCHA werden nicht unterstützt. Bei HTTP 403 versuchen Sie eine andere Quelle.
 
@@ -156,7 +158,7 @@ Die Archivierung stoppt Prüfungen und erhält die Preise. Unter **Archiv öffne
 
 Unter **Einstellungen** (/settings) ändern Sie Sprache und Zeitzone auch ohne aktive Seiten. Eine einzelne Seite wählen Sie unter /pages. Tippen Sie auf **Testbenachrichtigung** (/push), verlassen Sie den Chat und sperren Sie das Telefon. Nach 15 Sekunden sendet der Bot eine Nachricht. Falls kein Hinweis erscheint, erlauben Sie Telegram auf dem Sperrbildschirm und aktivieren Sie Benachrichtigungen für diesen Chat.
 
-Entpacken Sie 0.9.1 in einen separaten Ordner und starten Sie Install.cmd als Administrator, während 0.9.0 läuft. Das Programm sichert die zu ersetzenden Dateien, Einstellungen und den Verlauf und startet denselben Bot neu. Halten Sie die Sicherung privat.
+Entpacken Sie 0.9.2 in einen separaten Ordner und starten Sie Install.cmd als Administrator, während 0.9.0 oder 0.9.1 läuft. Das Programm sichert die zu ersetzenden Dateien, Einstellungen und den Verlauf und startet denselben Bot neu. Halten Sie die Sicherung privat.
 
 Wählen Sie unter **Archiv öffnen** neben der Seite **Endgültig löschen** und bestätigen Sie. Mit **Archiv leeren** → **Alles endgültig löschen** löschen Sie alle archivierten Seiten, auch die auf weiteren Bildschirmen.
 

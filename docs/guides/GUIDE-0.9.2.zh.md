@@ -1,8 +1,8 @@
-# PricePuffin 0.9.1 · 用户指南
+# PricePuffin 0.9.2 · 用户指南
 
 [← PricePuffin](../../docs/languages/README.zh.md)　·　[设置 Telegram 机器人](TELEGRAM.zh.md)
 
-[English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · **简体中文** · [한국어](GUIDE-0.9.1.ko.md) · [日本語](GUIDE-0.9.1.ja.md)
+[English](GUIDE-0.9.2.md) · [Deutsch](GUIDE-0.9.2.de.md) · [Français](GUIDE-0.9.2.fr.md) · [Español](GUIDE-0.9.2.es.md) · [Português](GUIDE-0.9.2.pt.md) · [RU](GUIDE-0.9.2.ru.md) · **简体中文** · [한국어](GUIDE-0.9.2.ko.md) · [日本語](GUIDE-0.9.2.ja.md)
 
 ## 工作原理
 
@@ -21,7 +21,7 @@
 
 ## 首次使用
 
-在负责检查价格的电脑或 VPS 上下载 [Windows 版 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip)。保持设备开机并联网，关闭睡眠模式。你可以用手机管理机器人。
+在负责检查价格的电脑或 VPS 上下载 [Windows 版 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip)。保持设备开机并联网，关闭睡眠模式。你可以用手机管理机器人。
 
 <picture>
   <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.zh.svg">
@@ -45,6 +45,8 @@ Windows 11 x64 · Windows Server 2022 x64 · Chrome / Edge
 发送 `/newpage`，输入名称、公开 HTTPS 地址、5 至 10080 分钟的间隔和币种。先试用自动识别。最多显示 20 条建议，其余商品可手动输入名称或唯一片段，每行一个，可分多条消息发送。点击检查，核对所有匹配后保存。返回可回到上一步，`/cancel` 会放弃输入。
 
 ## 价格识别
+
+有些价格要等同一网站的嵌入页面加载完成后才会显示在主页面上。现在 PricePuffin 也能识别这类价格。
 
 无货币符号时使用指定币种，币种不符则拒绝。保留 0 至 8 位小数，包括文本末尾的零，超出精度则跳过。仅格式变化不会提醒。若有多个金额或数字易与数量混淆，请分三行输入商品容器、名称和价格的 CSS 选择器。自动识别会跳过划线价格和有歧义的结果。不支持需要登录或验证码的网页。出现 HTTP 403 时请换用其他来源。
 
@@ -156,7 +158,7 @@ Windows x64 · Node.js 24.24.0 · NODE-LICENSE.txt · [CPython 3.14.11](https://
 
 即使没有正在监控的页面，也可以通过 /settings 更改语言和时区。在 /pages 中选择页面来调整其设置。点击**测试通知**（/push），退出聊天并锁屏。机器人会在 15 秒后单独发送消息。如果没有提示，请允许 Telegram 在锁屏时显示通知，并开启此聊天的通知。
 
-升级时请保持 0.9.0 运行，将 0.9.1 解压到单独的文件夹，以管理员身份运行 Install.cmd。安装程序会备份要替换的文件、设置和历史记录，然后重新启动原来的机器人。请勿分享备份。
+升级时请保持 0.9.0 或 0.9.1 运行，将 0.9.2 解压到单独的文件夹，以管理员身份运行 Install.cmd。安装程序会备份要替换的文件、设置和历史记录，然后重新启动原来的机器人。请勿分享备份。
 
 点击**查看归档**，选择页面旁的**永久删除**并确认。要删除所有归档页面（包括其他屏幕上的页面），请选择**清空归档** → **永久删除全部**。
 

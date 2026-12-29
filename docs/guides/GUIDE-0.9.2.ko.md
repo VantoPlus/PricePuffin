@@ -1,8 +1,8 @@
-# PricePuffin 0.9.1 · 사용 설명서
+# PricePuffin 0.9.2 · 사용 설명서
 
 [← PricePuffin](../../docs/languages/README.ko.md)　·　[Telegram 봇 설정 방법](TELEGRAM.ko.md)
 
-[English](GUIDE-0.9.1.md) · [Deutsch](GUIDE-0.9.1.de.md) · [Français](GUIDE-0.9.1.fr.md) · [Español](GUIDE-0.9.1.es.md) · [Português](GUIDE-0.9.1.pt.md) · [RU](GUIDE-0.9.1.ru.md) · [简体中文](GUIDE-0.9.1.zh.md) · **한국어** · [日本語](GUIDE-0.9.1.ja.md)
+[English](GUIDE-0.9.2.md) · [Deutsch](GUIDE-0.9.2.de.md) · [Français](GUIDE-0.9.2.fr.md) · [Español](GUIDE-0.9.2.es.md) · [Português](GUIDE-0.9.2.pt.md) · [RU](GUIDE-0.9.2.ru.md) · [简体中文](GUIDE-0.9.2.zh.md) · **한국어** · [日本語](GUIDE-0.9.2.ja.md)
 
 ## 작동 방식
 
@@ -21,7 +21,7 @@
 
 ## 처음 시작하기
 
-가격을 확인할 PC 또는 VPS에 [Windows용 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.1/PricePuffin-0.9.1-PublicPreview.zip)을 다운로드하세요. 컴퓨터를 켜 둔 채 인터넷 연결을 유지하고 절전 모드를 끄세요. 휴대폰으로 봇을 관리할 수 있습니다.
+가격을 확인할 PC 또는 VPS에 [Windows용 PricePuffin](https://github.com/VantoPlus/PricePuffin/releases/download/v0.9.2/PricePuffin-0.9.2-PublicPreview.zip)을 다운로드하세요. 컴퓨터를 켜 둔 채 인터넷 연결을 유지하고 절전 모드를 끄세요. 휴대폰으로 봇을 관리할 수 있습니다.
 
 <picture>
   <source media="(max-width: 720px)" srcset="../images/guide/start-mobile.ko.svg">
@@ -45,6 +45,8 @@ Windows 11 x64 · Windows Server 2022 x64 · Chrome / Edge
 `/newpage` 명령으로 이름, 공개 HTTPS 링크, 5~10080분의 간격과 통화를 지정하세요. 우선 자동 인식을 시도하세요. 추천은 최대 20개입니다. 나머지 이름이나 고유한 일부 문자열을 한 줄에 하나씩 입력하세요. 여러 메시지로 나눌 수 있습니다. 일치 결과를 확인한 후 저장하세요. 뒤로 가면 이전 단계로 돌아가고 `/cancel` 명령은 입력을 취소합니다.
 
 ## 가격 인식
+
+이제 PricePuffin은 같은 사이트에서 삽입한 페이지가 로드된 후 기본 페이지에 표시되는 가격도 인식할 수 있습니다.
 
 기호가 없으면 지정한 통화를 사용하며 다른 통화가 명시된 값은 제외합니다. 소수점 아래 0~8자리를 유지하며 텍스트 끝의 0도 보존합니다. 더 정밀한 값은 제외합니다. 형식만 바뀌면 알림을 보내지 않습니다. 금액이 여러 개이거나 수량과 혼동되면 상품 영역, 이름, 가격의 CSS 선택자를 세 줄로 입력하세요. 자동 인식은 취소선 가격과 모호한 결과를 제외합니다. 로그인이나 CAPTCHA가 필요한 페이지는 지원하지 않습니다. HTTP 403이면 다른 링크를 시도하세요.
 
@@ -156,7 +158,7 @@ Windows x64 · Node.js 24.24.0 · NODE-LICENSE.txt · [CPython 3.14.11](https://
 
 활성 페이지가 없어도 /settings에서 언어와 시간대를 바꿀 수 있습니다. 개별 설정은 /pages에서 페이지를 선택하세요. **테스트 알림**(/push)을 누른 뒤 채팅을 닫고 화면을 잠그세요. 15초 후 봇이 메시지를 보냅니다. 알림이 표시되지 않으면 Telegram 잠금 화면 알림과 이 채팅의 알림을 켜세요.
 
-0.9.0이 실행 중일 때 0.9.1을 별도 폴더에 풀고 Install.cmd를 관리자 권한으로 실행하세요. 교체할 파일과 설정, 기록을 백업한 후 기존 봇을 다시 시작합니다. 백업은 공유하지 마세요.
+0.9.0 또는 0.9.1이 실행 중일 때 0.9.2를 별도 폴더에 풀고 Install.cmd를 관리자 권한으로 실행하세요. 교체할 파일과 설정, 기록을 백업한 후 기존 봇을 다시 시작합니다. 백업은 공유하지 마세요.
 
 **보관함 보기**에서 페이지 옆의 **영구 삭제**를 누르고 확인하세요. 다른 화면에 있는 페이지까지 모두 삭제하려면 **보관함 비우기** → **모두 영구 삭제**를 선택하세요.
 
